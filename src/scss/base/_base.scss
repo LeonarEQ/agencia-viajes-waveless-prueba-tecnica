@@ -43,3 +43,26 @@ button {
   border: none;
   background: none;
 }
+
+/* Intro section */
+.section-intro {
+  .container {
+    max-width: 1128px;
+    margin: 0 auto;
+    text-align: center;
+    min-height: 74px;
+    padding: 2rem 1rem;
+  }
+
+  &__title {
+    font: $font-section-title;
+    color: $section-title-default;
+    margin-bottom: 0.5rem;
+  }
+
+  &__subtitle {
+    font: $font-section-subtitle;
+    color: $section-subtitle-default;
+    margin: 0;
+  }
+}

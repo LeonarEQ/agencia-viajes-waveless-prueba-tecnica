@@ -42,6 +42,25 @@ button {
   background: none;
 }
 
+/* Intro section */
+.section-intro .container {
+  max-width: 1128px;
+  margin: 0 auto;
+  text-align: center;
+  min-height: 74px;
+  padding: 2rem 1rem;
+}
+.section-intro__title {
+  font: 700 38px/40px "Syne", sans-serif;
+  color: #2f222f;
+  margin-bottom: 0.5rem;
+}
+.section-intro__subtitle {
+  font: 400 22px/26px "Nunito", sans-serif;
+  color: #6b7d8d;
+  margin: 0;
+}
+
 /* Component Variables */
 /* Reset CSS Modern */
 *,
