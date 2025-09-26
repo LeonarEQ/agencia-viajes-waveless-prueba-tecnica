@@ -14,18 +14,18 @@ $hero-title-default: $fg-on-dark-default;
 $hero-subtitle-default: $fg-on-dark-default;
 
 // Tab / Navbar
-$tab-selection-indicator-background-active: $bg-secondary-medium-default;
-$tab-selection-indicator-background-active-hover: $bg-secondary-medium-hover;
+$tab-navbar-selection-indicator-background-active: $bg-secondary-medium-default;
+$tab-navbar-selection-indicator-background-active-hover: $bg-secondary-medium-hover;
 
-$tab-text-default: $fg-on-white-default;
-$tab-text-hover: $fg-on-white-hover;
-$tab-text-selected: $fg-on-white-default;
-$tab-foreground-selected-hover: $fg-on-white-hover;
+$tab-navbar-text-default: $fg-on-white-default;
+$tab-navbar-text-hover: $fg-on-white-hover;
+$tab-navbar-text-selected: $fg-on-white-default;
+$tab-navbar-foreground-selected-hover: $fg-on-white-hover;
 
-$tab-icon-default: $icon-black-default;
-$tab-icon-hover: $icon-black-hover;
-$tab-icon-selected: $icon-black-default;
-$tab-icon-selected-hover: $icon-black-hover;
+$tab-navbar-icon-default: $icon-black-default;
+$tab-navbar-icon-hover: $icon-black-hover;
+$tab-navbar-icon-selected: $icon-black-default;
+$tab-navbar-icon-selected-hover: $icon-black-hover;
 
 // Button ( primary )
 $btn-primary-text-default: $fg-on-primary-dark-default;

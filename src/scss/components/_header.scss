@@ -1,0 +1,101 @@
+@use "../abstracts/variables.global" as *;
+@use "../abstracts/variables.semantic" as *;
+@use "../abstracts/variables.components" as *;
+@use "../abstracts/typography" as *;
+
+
+.header {
+        background-color: $navbar-background-default;
+        border-bottom: 1px solid $navbar-border-default;
+
+        .container {
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                height: 80px;
+                padding: 0 32px;
+        }
+
+        &__logo {
+                display: flex;
+                align-items: center;
+
+                img {
+                        height: 32px;
+                        width: 144.7px;                        
+                }
+        }
+
+        &__nav {
+                display: flex;
+                justify-content: center;
+                width: 736px;
+                height: 80px;
+        }
+
+        &__menu {
+
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                gap: 72px;
+                list-style: none;
+                margin: 0;
+                padding: 0;
+                height: 100%;
+        }
+
+        &__link {
+                font: $font-menu-default;
+                color: $tab-navbar-text-default;
+                min-width: 143px;
+                justify-content: center;
+                text-align: center;
+                display: inline-flex;
+                align-items: center;
+                gap: 0.5rem;
+                text-decoration: none;
+                transition: font 0.2s ease;
+
+                &:hover,
+                &:focus-visible {
+                        font: $font-menu-hover;
+                }
+
+                img {
+                        width: 18px;
+                        height: 18px;
+                        display: block;
+                }
+        }
+
+        &__actions .btn--primary {
+                font: $font-button-hover;
+                background: $btn-primary-background-default;
+                color: $btn-primary-text-default;
+                width: 132px;
+                height: 48px;
+                min-height: 48px;
+                padding: 12px 40px;
+                border-radius: 208px;
+                display: inline-flex;
+                align-items: center;
+                justify-content: center;
+                gap: 10px;
+                text-decoration: none;
+                transition: background-color 0.2s ease;
+
+                &:hover,
+                &:focus-visible {
+                        background: $btn-primary-background-hover;
+                }
+        }
+
+        &__icon {
+                width: 24px;
+                height: 24px;
+                display: inline-block;
+                background: currentColor;
+                mask-size: cover;               
+        }
+}

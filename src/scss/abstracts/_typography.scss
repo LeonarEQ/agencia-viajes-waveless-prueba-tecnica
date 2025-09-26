@@ -6,48 +6,52 @@ $font-secondary: 'Syne', sans-serif;
 $font-tertiary: 'Urbanist', sans-serif;
 
 // Menu
-$font-menu-default: $font-primary 600 16px/20px;
-$font-menu-hover: $font-primary 700 16px/20px;
+$font-menu-default: 600 16px/20px $font-primary;
+$font-menu-hover: 700 16px/20px $font-primary;
+
+// Button
+$font-button-default: 600 16px/24px $font-primary;
+$font-button-hover: 700 16px/24px $font-primary;
 
 // Hero
-$font-hero-title: $font-secondary 700 30px/34px;
-$font-hero-subtitle: $font-primary 500 20px/20px;
-$font-hero-cta: $font-primary 600 18px/24px;
-$font-hero-button: $font-primary 600 16px/24px;
+$font-hero-title: 700 30px/34px $font-secondary;
+$font-hero-subtitle: 500 20px/20px $font-primary;
+$font-hero-cta: 600 18px/24px $font-primary;
+$font-hero-button: 600 16px/24px $font-primary ;
 
 // Section
-$font-section-title: $font-secondary 700 38px/40px;
-$font-section-subtitle: $font-primary 400 22px/26px;
+$font-section-title: 700 38px/40px $font-secondary;
+$font-section-subtitle: 400 22px/26px $font-primary;
 
 // Filter
-$font-filter-title: $font-secondary 700 18px/24px;
-$font-filter-item: $font-primary 600 14px/20px;
-$font-filter-item-active: $font-primary 700 14px/20px;
-$font-filter-see-more: $font-primary 600 14px/20px;
-$font-filter-price: $font-primary 700 16px/20px;
-$font-filter-minmax: $font-primary 500 14px/20px;
+$font-filter-title: 700 18px/24px $font-secondary;
+$font-filter-item: 600 14px/20px $font-primary;
+$font-filter-item-active: 700 14px/20px $font-primary;
+$font-filter-see-more: 600 14px/20px $font-primary;
+$font-filter-price: 700 16px/20px $font-primary;
+$font-filter-minmax: 500 14px/20px $font-primary;
 
 // Card
-$font-card-tag: $font-primary 800 12px/16px;
-$font-card-country: $font-secondary 700 14px/18px;
-$font-card-days: $font-secondary 500 14px/18px;
-$font-card-title: $font-primary 700 18px/22px;
-$font-card-from: $font-primary 500 12px/16px;
-$font-card-price: $font-primary 700 22px/24px;
-$font-card-link: $font-primary 600 14px/16px;
-$font-card-button: $font-primary 600 16px/24px;
+$font-card-tag: 800 12px/16px $font-primary ;
+$font-card-country: 700 14px/18px $font-secondary;
+$font-card-days: 500 14px/18px $font-secondary ;
+$font-card-title: 700 18px/22px $font-primary ;
+$font-card-from: 500 12px/16px $font-primary;
+$font-card-price: 700 22px/24px $font-primary;
+$font-card-link: 600 14px/16px $font-primary;
+$font-card-button: 600 16px/24px $font-primary;
 
 // Modal
-$font-modal-title: $font-primary 700 18px/24px;
-$font-modal-country: $font-secondary 700 18px/24px;
-$font-modal-days: $font-secondary 500 18px/24px;
-$font-modal-item: $font-primary 500 18px/20px;
-$font-modal-price: $font-primary 700 18px/20px;
-$font-modal-tax: $font-primary 500 16px/20px;
-$font-modal-total: $font-primary 700 22px/24px;
+$font-modal-title: 700 18px/24px $font-primary;
+$font-modal-country: 700 18px/24px $font-secondary;
+$font-modal-days: 500 18px/24px $font-secondary;
+$font-modal-item: 500 18px/20px $font-primary;
+$font-modal-price: 700 18px/20px $font-primary;
+$font-modal-tax: 500 16px/20px $font-primary;
+$font-modal-total: 700 22px/24px $font-primary;
 
 // Footer
-$font-footer-credits: $font-primary 700 14px/20px;
+$font-footer-credits: 700 14px/20px $font-primary;
 
 // Tooltip
-$font-tooltip: $font-tertiary 500 14px/16px;
+$font-tooltip: 500 14px/16px $font-tertiary;

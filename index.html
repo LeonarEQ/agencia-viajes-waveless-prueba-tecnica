@@ -1,14 +1,62 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
+
 <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Waveless</title>
-</head>
-<body>
-        <h1>Hola Mundo</h1>
+        <title>Waveless agencia de viajes</title>
+        <link rel="stylesheet" href="dist/css/main.css">
+        <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&family=Syne:wght@500;600;700&family=Urbanist:wght@500&display=swap"
+                rel="stylesheet">
 
-        <script type="module" src="./dist/js/main.js"></script>
-        
+</head>
+
+<body>
+        <header class="header">
+                <div class="container">
+                        <!-- Logo -->
+                        <a href="/" class="header__logo" aria-label="Página principal">
+                                <img src="src/assets/images/logo-waveless.png" alt="Logo Waveless">
+                        </a>
+
+                        <!-- Navegación principal -->
+                        <nav class="header__nav" role="navigation" aria-label="Navegación principal">
+                                <ul class="header__menu">
+                                        <li class="header__item">
+                                                <a href="#aventura" class="header__link">
+                                                        <span class="header__icon"
+                                                                style="mask-image:url('src/assets/icons/mountains.svg')"></span>
+                                                        <span>Aventura</span>
+                                                </a>
+                                        </li>
+                                        <li class="header__item">
+                                                <a href="#destinos" class="header__link">
+                                                        <span class="header__icon"
+                                                                style="mask-image:url('src/assets/icons/world.svg')"></span>
+                                                        <span>Destinos</span>
+                                                </a>
+                                        </li>
+                                        <a href="#alojamiento" class="header__link">
+                                                <span class="header__icon"
+                                                        style="mask-image:url('src/assets/icons/house.svg')"></span>
+                                                <span>Alojamiento</span>
+                                        </a>
+                                        <li class="header__item">
+                                                <a href="#sobre-nosotros" class="header__link">
+                                                        <span>Sobre nosotros</span>
+                                                </a>
+                                        </li>
+                                </ul>
+                        </nav>
+
+                        <!-- Botón de reserva -->
+                        <div class="header__actions">
+                                <a href="#reserva" class="btn btn--primary"
+                                        aria-label="Ir a la sección de reserva">Reserva</a>
+                        </div>
+                </div>
+        </header>
+
 </body>
+
 </html>
