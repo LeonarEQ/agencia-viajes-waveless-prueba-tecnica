@@ -1,0 +1,53 @@
+/* Typography */
+
+// Font families
+$font-primary: 'Nunito', sans-serif;
+$font-secondary: 'Syne', sans-serif;
+$font-tertiary: 'Urbanist', sans-serif;
+
+// Menu
+$font-menu-default: $font-primary 600 16px/20px;
+$font-menu-hover: $font-primary 700 16px/20px;
+
+// Hero
+$font-hero-title: $font-secondary 700 30px/34px;
+$font-hero-subtitle: $font-primary 500 20px/20px;
+$font-hero-cta: $font-primary 600 18px/24px;
+$font-hero-button: $font-primary 600 16px/24px;
+
+// Section
+$font-section-title: $font-secondary 700 38px/40px;
+$font-section-subtitle: $font-primary 400 22px/26px;
+
+// Filter
+$font-filter-title: $font-secondary 700 18px/24px;
+$font-filter-item: $font-primary 600 14px/20px;
+$font-filter-item-active: $font-primary 700 14px/20px;
+$font-filter-see-more: $font-primary 600 14px/20px;
+$font-filter-price: $font-primary 700 16px/20px;
+$font-filter-minmax: $font-primary 500 14px/20px;
+
+// Card
+$font-card-tag: $font-primary 800 12px/16px;
+$font-card-country: $font-secondary 700 14px/18px;
+$font-card-days: $font-secondary 500 14px/18px;
+$font-card-title: $font-primary 700 18px/22px;
+$font-card-from: $font-primary 500 12px/16px;
+$font-card-price: $font-primary 700 22px/24px;
+$font-card-link: $font-primary 600 14px/16px;
+$font-card-button: $font-primary 600 16px/24px;
+
+// Modal
+$font-modal-title: $font-primary 700 18px/24px;
+$font-modal-country: $font-secondary 700 18px/24px;
+$font-modal-days: $font-secondary 500 18px/24px;
+$font-modal-item: $font-primary 500 18px/20px;
+$font-modal-price: $font-primary 700 18px/20px;
+$font-modal-tax: $font-primary 500 16px/20px;
+$font-modal-total: $font-primary 700 22px/24px;
+
+// Footer
+$font-footer-credits: $font-primary 700 14px/20px;
+
+// Tooltip
+$font-tooltip: $font-tertiary 500 14px/16px;

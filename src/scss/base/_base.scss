@@ -1,0 +1,45 @@
+@use "../abstracts/typography" as *;
+@use "../abstracts/variables.semantic" as *;
+
+/* Base Styles */
+
+html {
+  font-size: 100%;
+}
+
+body {
+  font: $font-primary 400 16px/24px;
+  color: $fg-on-white-default;
+  background-color: $bg-white-default;
+}
+
+/* Headings */
+h1, h2, h3, h4, h5, h6 {
+  font-family: $font-secondary;
+  font-weight: 700;
+  color: $fg-on-white-default;
+  line-height: 1.2;
+}
+
+/* Paragraphs */
+p {
+  font: $font-primary 400 16px/24px;
+  color: $fg-on-white-default;
+}
+
+/* Links */
+a {
+  color: $fg-link-default;
+  transition: color 0.2s ease-in-out;
+
+  &:hover {
+    color: $fg-link-hover;
+  }
+}
+
+/* Buttons */
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+}

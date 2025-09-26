@@ -1,3 +1,6 @@
+@use "variables.global" as *;
+@use "variables.semantic" as *;
+
 /* Component Variables */
 
 // Navbar
@@ -48,7 +51,7 @@ $btn-accent-border-hover: $border-secondary-medium-hover;
 
 $btn-accent-text-disabled: $fg-on-secondary-medium-disabled;
 $btn-accent-background-disabled: $bg-secondary-medium-disabled;
-$btn-accent-border-disabled: $border-secondary-medium-disabled;
+$btn-accent-border-disabled: $color-basic-000-white;
 
 // Button ( secondary )
 $btn-secondary-text-default:        $fg-primary-dark-default;
@@ -165,10 +168,10 @@ $checkbox-box-border-hover: $border-primary-dark-hover;
 $checkbox-box-border-selected: $border-primary-dark-default;
 $checkbox-box-border-selected-hover: $border-primary-dark-hover;
 
-$checkbox-text-default: $fg-text-on-white-default;
-$checkbox-text-hover: $fg-text-on-white-hover;
-$checkbox-text-selected: $fg-text-on-white-default;
-$checkbox-foreground-selected-hover: $fg-text-on-white-hover;
+$checkbox-text-default: $fg-on-white-default;
+$checkbox-text-hover: $fg-on-white-hover;
+$checkbox-text-selected: $fg-on-white-default;
+$checkbox-foreground-selected-hover: $fg-on-white-hover;
 
 // Card
 $card-background-default: $bg-white-default;
@@ -179,8 +182,8 @@ $card-title-hover: $fg-title-default;
 
 $card-text-default: $fg-text-on-light-default;
 $card-text-hover: $fg-text-on-light-hover;
-$card-top-price-text: $fg-text-on-light-default;
-$card-price: $foreground-text-on-light-default;
+$card-top-price-text: $fg-on-light-default;
+$card-price: $fg-on-light-default;
 
 $card-breakdown-foreground-default: $fg-primary-dark-default;
 $card-breakdown-foreground-hover: $fg-primary-dark-hover;

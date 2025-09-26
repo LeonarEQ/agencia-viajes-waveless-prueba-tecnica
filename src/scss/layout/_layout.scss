@@ -1,0 +1,60 @@
+// Layout System
+
+// Breakpoints
+$breakpoint-desktop: 1440px;
+$breakpoint-tablet-large: 959px;
+$breakpoint-tablet-small: 744px;
+$breakpoint-mobile: 390px;
+
+// Container
+.container {
+  width: 100%;
+  max-width: $breakpoint-desktop;
+  margin: 0 auto;
+  padding-left: 16px;
+  padding-right: 16px;
+
+  @media (max-width: $breakpoint-tablet-large) {
+    max-width: $breakpoint-tablet-large;
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+
+  @media (max-width: $breakpoint-tablet-small) {
+    max-width: $breakpoint-tablet-small;
+    padding-left: 8px;
+    padding-right: 8px;
+  }
+
+  @media (max-width: $breakpoint-mobile) {
+    max-width: $breakpoint-mobile;
+    padding-left: 4px;
+    padding-right: 4px;
+  }
+}
+
+// Grid system (12 columns)
+.grid {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 24px; 
+
+  @media (max-width: $breakpoint-tablet-large) {
+    gap: 20px;
+  }
+
+  @media (max-width: $breakpoint-tablet-small) {
+    gap: 16px;
+  }
+
+  @media (max-width: $breakpoint-mobile) {
+    gap: 12px;
+  }
+}
+
+// Column helpers
+@for $i from 1 through 12 {
+  .col-#{$i} {
+    grid-column: span $i;
+  }
+}
