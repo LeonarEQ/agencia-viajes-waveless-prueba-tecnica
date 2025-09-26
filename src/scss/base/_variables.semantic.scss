@@ -1,0 +1,240 @@
+/* Semantic Variables */
+
+// Background
+$bg-white-high-alpha: $color-basic-000-white-high-alpha;
+
+$bg-white-default: $color-basic-000-white;
+$bg-white-hover: $color-basic-050;
+
+$bg-light-default: $color-basic-050;
+$bg-light-hover: $color-basic-100;
+
+$bg-medium-light-default: $color-basic-100;
+$bg-medium-light-hover: $color-basic-200;
+
+$bg-medium-dark-default: $color-basic-300;
+$bg-medium-dark-hover: $color-basic-400;
+
+$bg-dark-default: $color-basic-000-white;
+$bg-dark-hover: $color-basic-000-white;
+
+$bg-black-default: $color-basic-000-white;
+$bg-black-hover: $color-basic-000-white;
+
+// Primary ( background )
+$bg-primary-low-alpha: $color-primary-low-alpha;
+
+$bg-primary-light-default: $color-primary-050;
+$bg-primary-light-hover: $color-primary-100;
+
+$bg-primary-medium-default: $color-basic-000-white;
+$bg-primary-medium-hover: $color-basic-000-white;
+
+$bg-primary-dark-default: $color-primary-700; 
+$bg-primary-dark-hover: $color-primary-800;
+
+$bg-primary-light-disabled: $color-basic-000-white;
+$bg-primary-medium-disabled: $color-basic-000-white;
+$bg-primary-dark-disabled: $color-basic-400;
+
+// Secondary ( background )
+$bg-secondary-light-default: $color-secondary-050;
+$bg-secondary-light-hover: $color-secondary-100;
+
+$bg-secondary-medium-light-default: $color-secondary-200;
+$bg-secondary-medium-light-hover: $color-secondary-300;
+
+$bg-secondary-medium-default: $color-secondary-400; 
+$bg-secondary-medium-hover: $color-secondary-500;
+
+$bg-secondary-dark-default: $color-basic-000-white;
+$bg-secondary-dark-hover: $color-basic-000-white;
+
+$bg-secondary-light-disabled: $color-basic-000-white;
+$bg-secondary-medium-disabled: $color-basic-500;
+$bg-secondary-dark-disabled: $color-basic-000-white;
+$bg-input-disabled: $color-basic-100;
+
+$bg-basic-medium-alpha: $color-basic-medium-alpha;
+
+// Foreground
+$fg-white-default: $color-basic-000-white;
+$fg-white-hover: $color-basic-000-white;
+
+$fg-on-white-default: $color-basic-800;
+$fg-on-white-hover: $color-basic-900;
+
+$fg-light-default: $color-basic-050;
+$fg-light-hover: $color-basic-100;
+
+$fg-on-light-default: $color-basic-800;
+$fg-on-light-hover: $color-basic-900;
+
+$fg-medium-light-default: $color-basic-500;
+$fg-medium-light-hover: $color-basic-600;
+
+$fg-medium-dark-default: $color-basic-700;
+$fg-medium-dark-hover: $color-basic-800;
+
+$fg-on-medium-default: $color-basic-800;
+$fg-on-medium-hover: $color-basic-900;
+
+$fg-dark-default: $color-basic-700;
+$fg-dark-hover: $color-basic-800;
+
+$fg-on-dark-default: $color-basic-000-white;
+$fg-on-dark-hover: $color-basic-000-white;
+
+$fg-black-default: $color-basic-800;
+$fg-black-hover: $color-basic-900;
+
+$fg-on-black-default: $color-basic-000-white;
+$fg-on-black-hover: $color-basic-000-white;
+
+// Primary ( foreground )
+$fg-primary-light-default: $color-basic-000-white;
+$fg-primary-light-hover: $color-basic-000-white;
+
+$fg-primary-medium-default: $color-basic-000-white;
+$fg-primary-medium-hover: $color-basic-000-white;
+
+$fg-primary-dark-default: $color-primary-700;
+$fg-primary-dark-hover: $color-primary-800;
+
+// On primary ( foreground )
+$fg-on-primary-light-default: $color-basic-000-white;
+$fg-on-primary-light-hover: $color-basic-000-white;
+
+$fg-on-primary-medium-default: $color-basic-000-white;
+$fg-on-primary-medium-hover: $color-basic-000-white;
+
+$fg-on-primary-dark-default: $color-basic-000-white;
+$fg-on-primary-dark-hover: $color-basic-050;
+
+$fg-on-primary-dark-disabled: $color-basic-600;
+
+// Secondary ( foreground )
+$fg-secondary-light-default: $color-basic-000-white;
+$fg-secondary-light-hover: $color-basic-000-white;
+
+$fg-secondary-medium-default: $color-secondary-400;
+$fg-secondary-medium-hover: $color-secondary-500;
+
+$fg-secondary-dark-default: $color-secondary-600;
+$fg-secondary-dark-hover: $color-secondary-700;
+
+// On secondary ( foreground )
+$fg-on-secondary-light-default: $color-basic-000-white;
+$fg-on-secondary-light-hover: $color-basic-000-white;
+
+$fg-on-secondary-medium-default: $color-secondary-800;
+$fg-on-secondary-medium-hover: $color-secondary-900;
+
+$fg-on-secondary-dark-default: $color-basic-000-white;
+$fg-on-secondary-dark-hover: $color-basic-000-white;
+
+$fg-on-secondary-medium-disabled: $color-basic-700;
+
+// Text ( foreground )
+$fg-text-on-light-default: $fg-on-light-default;
+$fg-text-on-light-hover: $fg-on-light-hover;
+
+$fg-text-on-dark-default: $fg-on-dark-default;
+$fg-text-on-dark-hover: $fg-on-dark-hover;
+
+$fg-text-light-disabled: $color-basic-400;
+$fg-text-dark-disabled: $color-basic-500;
+
+$fg-input-light-disabled: $fg-text-light-disabled;
+$fg-input-dark-disabled: $fg-text-dark-disabled;
+
+$fg-link-default: $fg-primary-dark-default;
+$fg-link-hover: $fg-primary-dark-hover;
+
+$fg-title-default: $fg-primary-dark-default;
+
+// Border 
+$border-white-default: $color-basic-000-white; 
+$border-white-hover: $color-basic-050;
+
+$border-light-default: $color-basic-050;
+$border-light-hover: $color-basic-100;
+
+$border-medium-default: $color-basic-100;
+$border-medium-hover: $color-basic-200;
+
+$border-dark-default: $color-basic-300;
+$border-dark-hover: $color-basic-400;
+
+$border-black-default: $color-basic-000-white;
+$border-black-hover: $color-basic-000-white;
+
+// Primary ( border )
+$border-primary-light-default: $color-basic-000-white;
+$border-primary-light-hover: $color-basic-000-white;
+
+$border-primary-medium-default: $color-basic-000-white;
+$border-primary-medium-hover: $color-basic-000-white;
+
+$border-primary-dark-default: $color-primary-700;
+$border-primary-dark-hover: $color-primary-800;
+
+$border-primary-dark-disabled: $color-basic-500;
+
+
+// Secondary ( border )
+
+$border-secondary-light-default: $color-basic-000-white;
+$border-secondary-light-hover: $color-basic-000-white;
+
+$border-secondary-medium-default: $color-secondary-400;
+$border-secondary-medium-hover: $color-secondary-500;
+
+$border-secondary-dark-default: $color-basic-000-white;
+$border-secondary-dark-hover: $color-basic-000-white;
+
+$border-input-disabled: $border-primary-dark-disabled;
+
+
+// Icon
+$icon-white-default: $color-basic-000-white; 
+$icon-white-hover: $color-basic-000-white;
+
+$icon-light-default: $color-basic-000-white;
+$icon-light-hover: $color-basic-000-white;
+
+$icon-medium-default: $color-basic-000-white;
+$icon-medium-hover: $color-basic-000-white;
+
+$icon-dark-default: $color-basic-000-white;
+$icon-dark-hover: $color-basic-000-white;
+
+$icon-black-default: $color-basic-800;
+$icon-black-hover: $color-basic-900;
+
+// Primary ( icon )
+$icon-primary-light-default: $color-basic-000-white;
+$icon-primary-light-hover: $color-basic-000-white;
+
+$icon-primary-medium-default: $color-basic-000-white;
+$icon-primary-medium-hover: $color-basic-000-white;
+
+$icon-primary-dark-default: $fg-primary-dark-default; 
+$icon-primary-dark-hover: $fg-primary-dark-hover;
+
+// Secondary ( icon )
+$icon-secondary-light-default: $color-basic-000-white;
+$icon-secondary-light-hover: $color-basic-000-white;
+
+$icon-secondary-medium-default: $fg-secondary-medium-default;
+$icon-secondary-medium-hover: $fg-secondary-medium-hover;
+
+$icon-secondary-dark-default: $fg-secondary-dark-default;
+$icon-secondary-dark-hover: $fg-secondary-dark-hover;
+
+$icon-disabled: $fg-text-dark-disabled;
+
+// Divisor ( icon )
+$divisor-light: $color-basic-100;
+$divisor-medium: $color-basic-400;
+

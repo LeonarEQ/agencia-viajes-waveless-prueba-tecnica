@@ -1,0 +1,260 @@
+/* Component Variables */
+
+// Navbar
+$navbar-background-default: $bg-white-default;
+$navbar-menu-icon-default: $fg-primary-dark-default;
+$navbar-menu-icon-hover: $fg-primary-dark-hover;
+$navbar-border-default: $border-secondary-medium-default;
+
+// Hero
+$hero-title-default: $fg-on-dark-default;
+$hero-subtitle-default: $fg-on-dark-default;
+
+// Tab / Navbar
+$tab-selection-indicator-background-active: $bg-secondary-medium-default;
+$tab-selection-indicator-background-active-hover: $bg-secondary-medium-hover;
+
+$tab-text-default: $fg-on-white-default;
+$tab-text-hover: $fg-on-white-hover;
+$tab-text-selected: $fg-on-white-default;
+$tab-foreground-selected-hover: $fg-on-white-hover;
+
+$tab-icon-default: $icon-black-default;
+$tab-icon-hover: $icon-black-hover;
+$tab-icon-selected: $icon-black-default;
+$tab-icon-selected-hover: $icon-black-hover;
+
+// Button ( primary )
+$btn-primary-text-default: $fg-on-primary-dark-default;
+$btn-primary-background-default: $bg-primary-dark-default;
+$btn-primary-border-default: $border-primary-dark-default;
+
+$btn-primary-text-hover: $fg-on-primary-dark-hover;
+$btn-primary-background-hover: $bg-primary-dark-hover;
+$btn-primary-border-hover: $border-primary-dark-hover;
+
+$btn-primary-text-disabled: $fg-on-primary-dark-disabled;
+$btn-primary-background-disabled: $bg-primary-dark-disabled;
+$btn-primary-border-disabled: $border-primary-dark-disabled;
+
+// Button ( accent )
+$btn-accent-text-default: $fg-on-secondary-medium-default;
+$btn-accent-background-default: $bg-secondary-medium-default;
+$btn-accent-border-default: $border-secondary-medium-default;
+
+$btn-accent-text-hover: $fg-on-secondary-medium-hover;
+$btn-accent-background-hover: $bg-secondary-medium-hover;
+$btn-accent-border-hover: $border-secondary-medium-hover;
+
+$btn-accent-text-disabled: $fg-on-secondary-medium-disabled;
+$btn-accent-background-disabled: $bg-secondary-medium-disabled;
+$btn-accent-border-disabled: $border-secondary-medium-disabled;
+
+// Button ( secondary )
+$btn-secondary-text-default:        $fg-primary-dark-default;
+$btn-secondary-background-default:  $bg-white-default;
+$btn-secondary-border-default:      $border-primary-dark-default;
+
+$btn-secondary-text-hover:          $fg-primary-dark-hover;
+$btn-secondary-background-hover:    $bg-white-hover;
+$btn-secondary-border-hover:        $border-primary-dark-hover;
+
+$btn-secondary-foreground-disabled: $fg-on-primary-dark-disabled;
+$btn-secondary-background-disabled: $bg-white-default;
+$btn-secondary-border-disabled:     $border-primary-dark-disabled;
+
+
+// Slider
+$slider-icon-default: $color-basic-000-white;
+$slider-icon-hover: $color-basic-000-white;
+
+$slider-background-default: $color-basic-000-white;
+$slider-background-hover: $color-basic-000-white;
+
+// Button / Slider Navigation
+$slider-nav-background-default: $bg-primary-low-alpha;
+$slider-nav-background-hover: $color-primary-700;
+
+$slider-nav-icon-default: $icon-white-default;
+$slider-nav-icon-hover: $icon-white-hover;
+
+// Button / Show Filter
+$show-filter-text-default: $fg-text-on-light-default;
+$show-filter-text-hover: $fg-text-on-light-hover;
+
+$show-filter-icon-default: $icon-black-default;
+$show-filter-icon-hover: $icon-black-hover;
+
+$show-filter-background-default: $bg-secondary-light-default;
+$show-filter-background-hover: $bg-secondary-light-hover;
+
+$show-filter-border-default: $border-medium-default;
+$show-filter-border-hover: $border-medium-hover;
+
+// Tag
+$tag-primary-background: $bg-secondary-medium-default;
+$tag-primary-text: $fg-black-default;
+$tag-secondary-background: $bg-medium-light-default;
+$tag-secondary-text: $fg-black-default;
+
+// Indicator / Slider
+$indicator-background-selected-default: $bg-secondary-medium-default;
+$indicator-background-selected-hover: $bg-secondary-medium-hover;
+
+$indicator-border-selected-default: $border-white-default;
+$indicator-border-selected-hover: $border-light-hover;
+
+$indicator-background-default: $bg-white-high-alpha;
+$indicator-background-hover: $bg-white-hover;
+$indicator-border-default: $border-white-default;
+$indicator-border-hover: $border-light-hover;
+
+// Form / Text Input
+$input-background-default: $bg-white-default;
+$input-background-hover: $bg-white-default;
+$input-background-focus: $bg-white-default;
+$input-background-focus-hover: $bg-white-default;
+$input-background-disabled: $bg-input-disabled;
+
+$input-border-default: $border-primary-dark-default;
+$input-border-hover: $border-primary-dark-hover;
+$input-border-focus: $border-primary-dark-default;
+$input-border-focus-hover: $border-primary-dark-hover;
+$input-border-disabled: $border-input-disabled;
+
+$input-label-default: $fg-secondary-dark-default;
+$input-label-hover: $fg-secondary-dark-hover;
+$input-label-focus: $fg-secondary-dark-default;
+$input-label-focus-hover: $fg-secondary-dark-hover;
+$input-label-disabled: $fg-input-light-disabled;
+
+$input-placeholder-default: $fg-medium-light-default;
+$input-placeholder-hover: $fg-medium-light-hover;
+$input-placeholder-focus: $border-input-disabled;
+$input-placeholder-focus-hover: $border-input-disabled;
+$input-placeholder-disabled: $fg-input-light-disabled;
+
+$input-text-default: $fg-text-on-light-default;
+$input-text-hover: $fg-text-on-light-hover;
+$input-text-focus: $fg-text-on-light-default;
+$input-text-focus-hover: $fg-text-on-light-hover;
+
+$input-icon-default: $icon-primary-dark-default;
+$input-icon-hover: $icon-primary-dark-hover;
+$input-icon-focus: $icon-primary-dark-default;
+$input-icon-focus-hover: $icon-primary-dark-hover;
+$input-icon-disabled: $icon-disabled;
+
+$input-chevron-default: $icon-primary-dark-default;
+$input-chevron-hover: $icon-primary-dark-hover;
+$input-chevron-focus: $icon-primary-dark-default;
+$input-chevron-focus-hover: $icon-primary-dark-hover;
+$input-chevron-disabled: $icon-disabled;
+
+// Form / Checkbox
+$checkbox-box-background-default: $bg-white-default;
+$checkbox-box-background-hover: $bg-white-default;
+$checkbox-box-background-selected: $bg-secondary-medium-default;
+$checkbox-box-background-selected-hover: $bg-secondary-medium-hover;
+
+$checkbox-check-icon-default: $icon-primary-dark-default;
+$checkbox-check-icon-hover: $icon-primary-dark-hover;
+
+$checkbox-box-border-default: $border-primary-dark-default;
+$checkbox-box-border-hover: $border-primary-dark-hover;
+$checkbox-box-border-selected: $border-primary-dark-default;
+$checkbox-box-border-selected-hover: $border-primary-dark-hover;
+
+$checkbox-text-default: $fg-text-on-white-default;
+$checkbox-text-hover: $fg-text-on-white-hover;
+$checkbox-text-selected: $fg-text-on-white-default;
+$checkbox-foreground-selected-hover: $fg-text-on-white-hover;
+
+// Card
+$card-background-default: $bg-white-default;
+$card-background-hover: $bg-white-default;
+
+$card-title-default: $fg-title-default;
+$card-title-hover: $fg-title-default;
+
+$card-text-default: $fg-text-on-light-default;
+$card-text-hover: $fg-text-on-light-hover;
+$card-top-price-text: $fg-text-on-light-default;
+$card-price: $foreground-text-on-light-default;
+
+$card-breakdown-foreground-default: $fg-primary-dark-default;
+$card-breakdown-foreground-hover: $fg-primary-dark-hover;
+$card-breakdown-chevron-default: $icon-primary-dark-default;
+$card-breakdown-chevron-hover: $icon-primary-dark-hover;
+
+// Card / Circuit Card
+$circuit-card-bottom-bar-background-default: $bg-secondary-light-default;
+$circuit-card-bottom-bar-background-hover: $bg-secondary-light-hover;
+
+// Filter
+$filter-section-title-default: $fg-text-on-light-default;
+$filter-name-text-default: $fg-on-light-default;
+$filter-name-text-hover: $fg-on-light-hover;
+$filter-name-text-open: $fg-secondary-dark-default;
+$filter-name-text-open-hover: $fg-secondary-dark-hover;
+
+$filter-icon-default: $fg-on-light-default;
+$filter-icon-hover: $fg-on-light-hover;
+$filter-icon-open: $icon-secondary-dark-default;
+$filter-icon-open-hover: $fg-on-light-default;
+
+$filter-chevron-default: $fg-on-light-default;
+$filter-chevron-hover: $fg-on-light-hover;
+$filter-chevron-open: $icon-secondary-dark-default;
+$filter-chevron-open-hover: $fg-on-light-default;
+
+$filter-link-default: $fg-link-default;
+$filter-link-hover: $fg-link-hover;
+$filter-divisor: $divisor-light;
+
+// Search
+$search-background-default: $bg-secondary-medium-light-default;
+$search-title-default: $fg-primary-dark-default;
+$search-summary-background-default: $bg-secondary-light-default;
+$search-summary-border-default: $border-medium-default;
+$search-text-default: $fg-text-on-light-default;
+
+// Overlay
+$overlay-close-icon-default: $icon-black-default;
+$overlay-close-icon-hover: $icon-black-hover;
+$overlay-background-default: $bg-white-default;
+$overlay-border-default: $border-medium-default;
+
+$overlay-top-bar-default: $bg-secondary-light-default;
+$overlay-bottom-bar-default: $overlay-top-bar-default;
+
+$overlay-bar-text-default: $fg-text-on-light-default;
+$overlay-bar-text-hover: $fg-text-on-light-hover;
+$overlay-title-default: $fg-title-default;
+$overlay-text-default: $fg-text-on-light-default;
+$overlay-price-default: $fg-text-on-light-default;
+$overlay-link-default: $fg-link-default;
+$overlay-link-hover: $fg-link-hover;
+$overlay-alpha-background-default: $bg-basic-medium-alpha;
+
+// Overlay / Modal
+$modal-price-box-border-default: $border-primary-dark-default;
+$modal-price-box-background-default: $bg-secondary-light-default;
+
+// Contact
+$contact-title-default: $fg-primary-dark-default;
+$contact-text-default: $color-primary-800;
+$contact-link-default: $fg-link-default;
+$contact-link-hover: $fg-link-hover;
+
+$contact-social-media-icon-default: $icon-white-default;
+$contact-social-media-icon-hover: $icon-white-hover;
+$contact-social-media-background-default: $bg-primary-dark-default;
+$contact-social-media-background-hover: $bg-primary-dark-hover;
+
+// Footer
+$footer-background-default: $bg-secondary-light-default;
+$footer-list-item-text-default: $fg-on-light-default;
+$footer-list-item-text-hover: $fg-text-on-light-hover;
+$footer-background-bottom-bar-default: $bg-medium-light-default;
+$footer-foreground-bottom-bar-default: $fg-primary-dark-default;
