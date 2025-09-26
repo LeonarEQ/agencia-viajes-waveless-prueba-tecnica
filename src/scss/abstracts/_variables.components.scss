@@ -75,11 +75,11 @@ $slider-background-default: $color-basic-000-white;
 $slider-background-hover: $color-basic-000-white;
 
 // Button / Slider Navigation
-$slider-nav-background-default: $bg-primary-low-alpha;
-$slider-nav-background-hover: $color-primary-700;
+$btn-slider-nav-background-default: $bg-primary-low-alpha;
+$btn-slider-nav-background-hover: $color-primary-700;
 
-$slider-nav-icon-default: $icon-white-default;
-$slider-nav-icon-hover: $icon-white-hover;
+$btn-slider-nav-icon-default: $icon-white-default;
+$btn-slider-nav-icon-hover: $icon-white-hover;
 
 // Button / Show Filter
 $show-filter-text-default: $fg-text-on-light-default;
@@ -101,16 +101,16 @@ $tag-secondary-background: $bg-medium-light-default;
 $tag-secondary-text: $fg-black-default;
 
 // Indicator / Slider
-$indicator-background-selected-default: $bg-secondary-medium-default;
-$indicator-background-selected-hover: $bg-secondary-medium-hover;
+$indicator-slider-background-selected-default: $bg-secondary-medium-default;
+$indicator-slider-background-selected-hover: $bg-secondary-medium-hover;
 
-$indicator-border-selected-default: $border-white-default;
-$indicator-border-selected-hover: $border-light-hover;
+$indicator-slider-border-selected-default: $border-white-default;
+$indicator-slider-border-selected-hover: $border-light-hover;
 
-$indicator-background-default: $bg-white-high-alpha;
-$indicator-background-hover: $bg-white-hover;
-$indicator-border-default: $border-white-default;
-$indicator-border-hover: $border-light-hover;
+$indicator-slider-background-default: $bg-white-high-alpha;
+$indicator-slider-background-hover: $bg-white-hover;
+$indicator-slider-border-default: $border-white-default;
+$indicator-slider-border-hover: $border-light-hover;
 
 // Form / Text Input
 $input-background-default: $bg-white-default;

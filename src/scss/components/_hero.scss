@@ -1,0 +1,126 @@
+@use "../abstracts/variables.global" as *;
+@use "../abstracts/variables.semantic" as *;
+@use "../abstracts/variables.components" as *;
+@use "../abstracts/typography" as *;
+
+
+.hero {
+  position: relative;
+  height: 400px;
+  overflow: hidden;
+
+  &__slide {
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+
+  &__content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 326px;
+    gap: 1.5rem;
+    text-align: center;
+  }
+
+  &__title {
+    font: $font-hero-title;
+    color: $hero-title-default;
+  }
+
+  &__subtitle {
+    font: $font-hero-subtitle;
+    color: $hero-subtitle-default;
+  }
+
+  &__cta {
+    font: $font-hero-cta;
+    background: $btn-accent-background-default;
+    color: $btn-accent-text-default;
+    min-width: 200px;
+    min-height: 48px;
+    padding: 12px 40px;
+    border-radius: 208px;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    transition: background-color 0.2s ease;
+
+    &:hover,
+    &:focus-visible {
+      background: $bg-secondary-medium-hover;
+    }
+  }
+
+  &__indicators {
+    padding-bottom: 1rem;
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+  }
+
+  &__dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    border: 1px solid $indicator-slider-border-selected-default;
+    background: $indicator-slider-background-default;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+
+    &[aria-selected="true"] {
+      background: $indicator-slider-background-selected-default;
+    }
+  }
+
+  &__arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 40px;
+    height: 40px;
+    background-color: $btn-slider-nav-background-default;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 2px;
+    padding: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+
+    .hero__icon {
+      width: 24px;
+      height: 24px;
+      background: $btn-slider-nav-icon-default;
+      mask-size: auto;
+      mask-repeat: no-repeat;
+      mask-position: center;
+    }
+
+    &--left {
+      left: 0;
+    }
+
+    &--right {
+      right: 0;
+
+      .hero__icon {
+        transform: rotate(180deg);
+      }
+    }
+
+    &:hover,
+    &:focus-visible {
+      background-color: $btn-slider-nav-background-hover;
+    }
+  }
+}

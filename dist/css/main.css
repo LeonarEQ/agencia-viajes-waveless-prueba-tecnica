@@ -1,7 +1,48 @@
+/* Typography */
 /* Global Variables */
 /* Semantic Variables */
+/* Base Styles */
+html {
+  font-size: 100%;
+}
+
+body {
+  font: "Nunito", sans-serif 400 16px/24px;
+  color: #342e34;
+  background-color: #ffffff;
+}
+
+/* Headings */
+h1, h2, h3, h4, h5, h6 {
+  font-family: "Syne", sans-serif;
+  font-weight: 700;
+  color: #342e34;
+  line-height: 1.2;
+}
+
+/* Paragraphs */
+p {
+  font: "Nunito", sans-serif 400 16px/24px;
+  color: #342e34;
+}
+
+/* Links */
+a {
+  color: #622760;
+  transition: color 0.2s ease-in-out;
+}
+a:hover {
+  color: #471f45;
+}
+
+/* Buttons */
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
 /* Component Variables */
-/* Typography */
 /* Reset CSS Modern */
 *,
 *::before,
@@ -43,47 +84,6 @@ a {
 ul,
 ol {
   list-style: none;
-}
-
-/* Base Styles */
-html {
-  font-size: 100%;
-}
-
-body {
-  font: "Nunito", sans-serif 400 16px/24px;
-  color: #342e34;
-  background-color: #ffffff;
-}
-
-/* Headings */
-h1, h2, h3, h4, h5, h6 {
-  font-family: "Syne", sans-serif;
-  font-weight: 700;
-  color: #342e34;
-  line-height: 1.2;
-}
-
-/* Paragraphs */
-p {
-  font: "Nunito", sans-serif 400 16px/24px;
-  color: #342e34;
-}
-
-/* Links */
-a {
-  color: #622760;
-  transition: color 0.2s ease-in-out;
-}
-a:hover {
-  color: #471f45;
-}
-
-/* Buttons */
-button {
-  cursor: pointer;
-  border: none;
-  background: none;
 }
 
 .container {
@@ -264,6 +264,110 @@ button {
   display: inline-block;
   background: currentColor;
   mask-size: cover;
+}
+
+.hero {
+  position: relative;
+  height: 400px;
+  overflow: hidden;
+}
+.hero__slide {
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.hero__content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 326px;
+  gap: 1.5rem;
+  text-align: center;
+}
+.hero__title {
+  font: 700 30px/34px "Syne", sans-serif;
+  color: #ffffff;
+}
+.hero__subtitle {
+  font: 500 20px/20px "Nunito", sans-serif;
+  color: #ffffff;
+}
+.hero__cta {
+  font: 600 18px/24px "Nunito", sans-serif;
+  background: #ff8f50;
+  color: #4e250e;
+  min-width: 200px;
+  min-height: 48px;
+  padding: 12px 40px;
+  border-radius: 208px;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  transition: background-color 0.2s ease;
+}
+.hero__cta:hover, .hero__cta:focus-visible {
+  background: #d67843;
+}
+.hero__indicators {
+  padding-bottom: 1rem;
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
+.hero__dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  border: 1px solid #ffffff;
+  background: rgba(224, 217, 224, 0.72);
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+.hero__dot[aria-selected=true] {
+  background: #ff8f50;
+}
+.hero__arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 40px;
+  height: 40px;
+  background-color: rgba(98, 47, 96, 0.32);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 2px;
+  padding: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+.hero__arrow .hero__icon {
+  width: 24px;
+  height: 24px;
+  background: #ffffff;
+  mask-size: auto;
+  mask-repeat: no-repeat;
+  mask-position: center;
+}
+.hero__arrow--left {
+  left: 0;
+}
+.hero__arrow--right {
+  right: 0;
+}
+.hero__arrow--right .hero__icon {
+  transform: rotate(180deg);
+}
+.hero__arrow:hover, .hero__arrow:focus-visible {
+  background-color: #622760;
 }
 
 /*# sourceMappingURL=main.css.map */
