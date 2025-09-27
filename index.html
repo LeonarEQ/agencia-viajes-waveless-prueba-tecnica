@@ -96,217 +96,554 @@
                 </div>
         </section>
 
-        <!-- Section intro -->
-        <section class="section-intro">
-                <div class="container">
-                        <h2 class="section-intro__title">Vive tus propias aventuras</h2>
-                        <p class="section-intro__subtitle">
-                                Para los que les gusta explorar y conocer mundo sin complejos
-                        </p>
-                </div>
-        </section>
+        <main class="layout">
 
-        <!-- Filtros -->
-        <aside class="filter" aria-label="Filtrar resultados de búsqueda">
-                <!-- Título -->
-                <h2 class="filter__title">Filtrar mi búsqueda</h2>
-
-                <!-- Cuerpo -->
-                <div class="filter__body">
-
-                        <!-- Grupo: Destinos -->
-                        <div class="filter__group">
-                                <button class="filter__toggle" aria-expanded="false">
-                                        <span class="filter__icon" style="mask-image:url('src/assets/icons/world.svg')"
-                                                aria-hidden="true"></span>
-                                        <span class="filter__label">Destinos</span>
-                                </button>
+                <!-- Section intro -->
+                <section class="section-intro">
+                        <div class="container">
+                                <h2 class="section-intro__title">Vive tus propias aventuras</h2>
+                                <p class="section-intro__subtitle">
+                                        Para los que les gusta explorar y conocer mundo sin complejos
+                                </p>
                         </div>
+                </section>
 
-                        <!-- Grupo: Aventura -->
-                        <div class="filter__group">
-                                <button class="filter__toggle" aria-expanded="false">
-                                        <span class="filter__icon"
-                                                style="mask-image:url('src/assets/icons/mountains.svg')"
-                                                aria-hidden="true"></span>
-                                        <span class="filter__label">Aventura</span>
-                                </button>
+                <div class="layout__content">
 
-                                <ul class="filter__list">
-                                        <li class="filter__item">
-                                                <label class="filter__option">
-                                                        <input type="checkbox" class="filter__checkbox" name="aventura"
-                                                                value="quads">
-                                                        <span class="filter__box">
-                                                                <span class="filter__icon"
-                                                                        style="mask-image:url('src/assets/icons/check.svg')"
-                                                                        aria-hidden="true"></span>
-                                                        </span>
-                                                        <span class="filter__text" data-text="Quads">Quads</span>
+                        <!-- Filtros -->
+                        <aside class="filter" aria-label="Filtrar resultados de búsqueda">
+                                <!-- Título -->
+                                <h2 class="filter__title">Filtrar mi búsqueda</h2>
 
-                                                        <span class="filter__tooltip">
-                                                                <span class="filter__tooltip-icon"
-                                                                        style="mask-image:url('src/assets/icons/tooltip.svg')"
-                                                                        aria-hidden="true"></span>
-                                                                <span class="filter__tooltip-text">Lorem ipsum</span>
-                                                        </span>
-                                                </label>
-                                        </li>
-                                        <li class="filter__item">
-                                                <label class="filter__option">
-                                                        <input type="checkbox" class="filter__checkbox" name="aventura"
-                                                                value="parapente">
-                                                        <span class="filter__box">
-                                                                <span class="filter__icon"
-                                                                        style="mask-image:url('src/assets/icons/check.svg')"
-                                                                        aria-hidden="true"></span>
-                                                        </span>
-                                                        <span class="filter__text" data-text="Parapente">Parapente</span>
+                                <!-- Cuerpo -->
+                                <div class="filter__body">
 
-                                                        <span class="filter__tooltip">
-                                                                <span class="filter__tooltip-icon"
-                                                                        style="mask-image:url('src/assets/icons/tooltip.svg')"
-                                                                        aria-hidden="true"></span>
-                                                                <span class="filter__tooltip-text">Lorem ipsum</span>
-                                                        </span>
-                                                </label>
-                                        </li>
-                                        <li class="filter__item">
-                                                <label class="filter__option">
-                                                        <input type="checkbox" class="filter__checkbox" name="aventura"
-                                                                value="rafting">
-                                                        <span class="filter__box">
-                                                                <span class="filter__icon"
-                                                                        style="mask-image:url('src/assets/icons/check.svg')"
-                                                                        aria-hidden="true"></span>
-                                                        </span>
-                                                        <span class="filter__text" data-text="Rafting">Rafting</span>
-
-                                                        <span class="filter__tooltip">
-                                                                <span class="filter__tooltip-icon"
-                                                                        style="mask-image:url('src/assets/icons/tooltip.svg')"
-                                                                        aria-hidden="true"></span>
-                                                                <span class="filter__tooltip-text">Lorem ipsum</span>
-                                                        </span>
-                                                </label>
-                                        </li>
-                                        <li class="filter__item">
-                                                <label class="filter__option">
-                                                        <input type="checkbox" class="filter__checkbox" name="aventura"
-                                                                value="explora">
-                                                        <span class="filter__box">
-                                                                <span class="filter__icon"
-                                                                        style="mask-image:url('src/assets/icons/check.svg')"
-                                                                        aria-hidden="true"></span>
-                                                        </span>
-                                                        <span class="filter__text" data-text="Explora">Explora</span>
-
-                                                        <span class="filter__tooltip">
-                                                                <span class="filter__tooltip-icon"
-                                                                        style="mask-image:url('src/assets/icons/tooltip.svg')"
-                                                                        aria-hidden="true"></span>
-                                                                <span class="filter__tooltip-text">Lorem ipsum</span>
-                                                        </span>
-                                                </label>
-                                        </li>
-                                        <li class="filter__item">
-                                                <label class="filter__option">
-                                                        <input type="checkbox" class="filter__checkbox" name="aventura"
-                                                                value="paracaidas">
-                                                        <span class="filter__box">
-                                                                <span class="filter__icon"
-                                                                        style="mask-image:url('src/assets/icons/check.svg')"
-                                                                        aria-hidden="true"></span>
-                                                        </span>
-                                                        <span class="filter__text" data-text="Paracaídas">Paracaídas</span>
-
-                                                        <span class="filter__tooltip">
-                                                                <span class="filter__tooltip-icon"
-                                                                        style="mask-image:url('src/assets/icons/tooltip.svg')"
-                                                                        aria-hidden="true"></span>
-                                                                <span class="filter__tooltip-text">Lorem ipsum</span>
-                                                        </span>
-                                                </label>
-                                        </li>
-                                        <li class="filter__item">
-                                                <label class="filter__option">
-                                                        <input type="checkbox" class="filter__checkbox" name="aventura"
-                                                                value="snowboard">
-                                                        <span class="filter__box">
-                                                                <span class="filter__icon"
-                                                                        style="mask-image:url('src/assets/icons/check.svg')"
-                                                                        aria-hidden="true"></span>
-                                                        </span>
-                                                        <span class="filter__text" data-text="Snowboard">Snowboard</span>
-
-                                                        <span class="filter__tooltip">
-                                                                <span class="filter__tooltip-icon"
-                                                                        style="mask-image:url('src/assets/icons/tooltip.svg')"
-                                                                        aria-hidden="true"></span>
-                                                                <span class="filter__tooltip-text">Lorem ipsum</span>
-                                                        </span>
-                                                </label>
-                                        </li>
-                                        <li class="filter__item">
-                                                <label class="filter__option">
-                                                        <input type="checkbox" class="filter__checkbox" name="aventura"
-                                                                value="surf">
-                                                        <span class="filter__box">
-                                                                <span class="filter__icon"
-                                                                        style="mask-image:url('src/assets/icons/check.svg')"
-                                                                        aria-hidden="true"></span>
-                                                        </span>
-                                                        <span class="filter__text" data-text="Surf">Surf</span>
-
-                                                        <span class="filter__tooltip">
-                                                                <span class="filter__tooltip-icon"
-                                                                        style="mask-image:url('src/assets/icons/tooltip.svg')"
-                                                                        aria-hidden="true"></span>
-                                                                <span class="filter__tooltip-text">Lorem ipsum</span>
-                                                        </span>
-                                                </label>
-                                        </li>
-                                        <li class="filter__item filter__more">
-                                                <a href="#" class="filter__link">Ver 21 más</a>
-                                        </li>
-                                </ul>
-                        </div>
-
-                        <!-- Grupo: Alojamiento -->
-                        <div class="filter__group">
-                                <button class="filter__toggle" aria-expanded="false">
-                                        <span class="filter__icon" style="mask-image:url('src/assets/icons/house.svg')"
-                                                aria-hidden="true"></span>
-                                        <span class="filter__label">Alojamiento</span>
-                                </button>
-                        </div>
-
-                        <!-- Grupo: Precio -->
-                        <div class="filter__group">
-                                <button class="filter__toggle" aria-expanded="false">
-                                        <span class="filter__icon" style="mask-image:url('src/assets/icons/tag.svg')"
-                                                aria-hidden="true"></span>
-                                        <span class="filter__label">Precio</span>
-                                </button>
-                                <div class="filter__range">
-                                        <div class="filter__input-wrapper">
-                                                <span class="filter__input-icon"
-                                                        style="mask-image:url('src/assets/icons/tag.svg')"
-                                                        aria-hidden="true"></span>
-                                                <input type="number" id="min-price" class="filter__input"
-                                                        placeholder="Mínimo" min="0">
+                                        <!-- Grupo: Destinos -->
+                                        <div class="filter__group">
+                                                <button class="filter__toggle" aria-expanded="false">
+                                                        <span class="filter__icon"
+                                                                style="mask-image:url('src/assets/icons/world.svg')"
+                                                                aria-hidden="true"></span>
+                                                        <span class="filter__label">Destinos</span>
+                                                </button>
                                         </div>
-                                        <div class="filter__input-wrapper">
-                                                <span class="filter__input-icon"
-                                                        style="mask-image:url('src/assets/icons/tag.svg')"
-                                                        aria-hidden="true"></span>
-                                                <input type="number" id="max-price" class="filter__input"
-                                                        placeholder="Máximo" min="0">
+
+                                        <!-- Grupo: Aventura -->
+                                        <div class="filter__group">
+                                                <button class="filter__toggle" aria-expanded="false">
+                                                        <span class="filter__icon"
+                                                                style="mask-image:url('src/assets/icons/mountains.svg')"
+                                                                aria-hidden="true"></span>
+                                                        <span class="filter__label">Aventura</span>
+                                                </button>
+
+                                                <ul class="filter__list">
+                                                        <li class="filter__item">
+                                                                <label class="filter__option">
+                                                                        <input type="checkbox" class="filter__checkbox"
+                                                                                name="aventura" value="quads">
+                                                                        <span class="filter__box">
+                                                                                <span class="filter__icon"
+                                                                                        style="mask-image:url('src/assets/icons/check.svg')"
+                                                                                        aria-hidden="true"></span>
+                                                                        </span>
+                                                                        <span class="filter__text"
+                                                                                data-text="Quads">Quads</span>
+
+                                                                        <span class="filter__tooltip">
+                                                                                <span class="filter__tooltip-icon"
+                                                                                        style="mask-image:url('src/assets/icons/tooltip.svg')"
+                                                                                        aria-hidden="true"></span>
+                                                                                <span class="filter__tooltip-text">Lorem
+                                                                                        ipsum</span>
+                                                                        </span>
+                                                                </label>
+                                                        </li>
+                                                        <li class="filter__item">
+                                                                <label class="filter__option">
+                                                                        <input type="checkbox" class="filter__checkbox"
+                                                                                name="aventura" value="parapente">
+                                                                        <span class="filter__box">
+                                                                                <span class="filter__icon"
+                                                                                        style="mask-image:url('src/assets/icons/check.svg')"
+                                                                                        aria-hidden="true"></span>
+                                                                        </span>
+                                                                        <span class="filter__text"
+                                                                                data-text="Parapente">Parapente</span>
+
+                                                                        <span class="filter__tooltip">
+                                                                                <span class="filter__tooltip-icon"
+                                                                                        style="mask-image:url('src/assets/icons/tooltip.svg')"
+                                                                                        aria-hidden="true"></span>
+                                                                                <span class="filter__tooltip-text">Lorem
+                                                                                        ipsum</span>
+                                                                        </span>
+                                                                </label>
+                                                        </li>
+                                                        <li class="filter__item">
+                                                                <label class="filter__option">
+                                                                        <input type="checkbox" class="filter__checkbox"
+                                                                                name="aventura" value="rafting">
+                                                                        <span class="filter__box">
+                                                                                <span class="filter__icon"
+                                                                                        style="mask-image:url('src/assets/icons/check.svg')"
+                                                                                        aria-hidden="true"></span>
+                                                                        </span>
+                                                                        <span class="filter__text"
+                                                                                data-text="Rafting">Rafting</span>
+
+                                                                        <span class="filter__tooltip">
+                                                                                <span class="filter__tooltip-icon"
+                                                                                        style="mask-image:url('src/assets/icons/tooltip.svg')"
+                                                                                        aria-hidden="true"></span>
+                                                                                <span class="filter__tooltip-text">Lorem
+                                                                                        ipsum</span>
+                                                                        </span>
+                                                                </label>
+                                                        </li>
+                                                        <li class="filter__item">
+                                                                <label class="filter__option">
+                                                                        <input type="checkbox" class="filter__checkbox"
+                                                                                name="aventura" value="explora">
+                                                                        <span class="filter__box">
+                                                                                <span class="filter__icon"
+                                                                                        style="mask-image:url('src/assets/icons/check.svg')"
+                                                                                        aria-hidden="true"></span>
+                                                                        </span>
+                                                                        <span class="filter__text"
+                                                                                data-text="Explora">Explora</span>
+
+                                                                        <span class="filter__tooltip">
+                                                                                <span class="filter__tooltip-icon"
+                                                                                        style="mask-image:url('src/assets/icons/tooltip.svg')"
+                                                                                        aria-hidden="true"></span>
+                                                                                <span class="filter__tooltip-text">Lorem
+                                                                                        ipsum</span>
+                                                                        </span>
+                                                                </label>
+                                                        </li>
+                                                        <li class="filter__item">
+                                                                <label class="filter__option">
+                                                                        <input type="checkbox" class="filter__checkbox"
+                                                                                name="aventura" value="paracaidas">
+                                                                        <span class="filter__box">
+                                                                                <span class="filter__icon"
+                                                                                        style="mask-image:url('src/assets/icons/check.svg')"
+                                                                                        aria-hidden="true"></span>
+                                                                        </span>
+                                                                        <span class="filter__text"
+                                                                                data-text="Paracaídas">Paracaídas</span>
+
+                                                                        <span class="filter__tooltip">
+                                                                                <span class="filter__tooltip-icon"
+                                                                                        style="mask-image:url('src/assets/icons/tooltip.svg')"
+                                                                                        aria-hidden="true"></span>
+                                                                                <span class="filter__tooltip-text">Lorem
+                                                                                        ipsum</span>
+                                                                        </span>
+                                                                </label>
+                                                        </li>
+                                                        <li class="filter__item">
+                                                                <label class="filter__option">
+                                                                        <input type="checkbox" class="filter__checkbox"
+                                                                                name="aventura" value="snowboard">
+                                                                        <span class="filter__box">
+                                                                                <span class="filter__icon"
+                                                                                        style="mask-image:url('src/assets/icons/check.svg')"
+                                                                                        aria-hidden="true"></span>
+                                                                        </span>
+                                                                        <span class="filter__text"
+                                                                                data-text="Snowboard">Snowboard</span>
+
+                                                                        <span class="filter__tooltip">
+                                                                                <span class="filter__tooltip-icon"
+                                                                                        style="mask-image:url('src/assets/icons/tooltip.svg')"
+                                                                                        aria-hidden="true"></span>
+                                                                                <span class="filter__tooltip-text">Lorem
+                                                                                        ipsum</span>
+                                                                        </span>
+                                                                </label>
+                                                        </li>
+                                                        <li class="filter__item">
+                                                                <label class="filter__option">
+                                                                        <input type="checkbox" class="filter__checkbox"
+                                                                                name="aventura" value="surf">
+                                                                        <span class="filter__box">
+                                                                                <span class="filter__icon"
+                                                                                        style="mask-image:url('src/assets/icons/check.svg')"
+                                                                                        aria-hidden="true"></span>
+                                                                        </span>
+                                                                        <span class="filter__text"
+                                                                                data-text="Surf">Surf</span>
+
+                                                                        <span class="filter__tooltip">
+                                                                                <span class="filter__tooltip-icon"
+                                                                                        style="mask-image:url('src/assets/icons/tooltip.svg')"
+                                                                                        aria-hidden="true"></span>
+                                                                                <span class="filter__tooltip-text">Lorem
+                                                                                        ipsum</span>
+                                                                        </span>
+                                                                </label>
+                                                        </li>
+                                                        <li class="filter__item filter__more">
+                                                                <a href="#" class="filter__link">Ver 21 más</a>
+                                                        </li>
+                                                </ul>
+                                        </div>
+
+                                        <!-- Grupo: Alojamiento -->
+                                        <div class="filter__group">
+                                                <button class="filter__toggle" aria-expanded="false">
+                                                        <span class="filter__icon"
+                                                                style="mask-image:url('src/assets/icons/house.svg')"
+                                                                aria-hidden="true"></span>
+                                                        <span class="filter__label">Alojamiento</span>
+                                                </button>
+                                        </div>
+
+                                        <!-- Grupo: Precio -->
+                                        <div class="filter__group">
+                                                <button class="filter__toggle" aria-expanded="false">
+                                                        <span class="filter__icon"
+                                                                style="mask-image:url('src/assets/icons/tag.svg')"
+                                                                aria-hidden="true"></span>
+                                                        <span class="filter__label">Precio</span>
+                                                </button>
+                                                <div class="filter__range">
+                                                        <div class="filter__input-wrapper">
+                                                                <span class="filter__input-icon"
+                                                                        style="mask-image:url('src/assets/icons/tag.svg')"
+                                                                        aria-hidden="true"></span>
+                                                                <input type="number" id="min-price"
+                                                                        class="filter__input" placeholder="Mínimo"
+                                                                        min="0">
+                                                        </div>
+                                                        <div class="filter__input-wrapper">
+                                                                <span class="filter__input-icon"
+                                                                        style="mask-image:url('src/assets/icons/tag.svg')"
+                                                                        aria-hidden="true"></span>
+                                                                <input type="number" id="max-price"
+                                                                        class="filter__input" placeholder="Máximo"
+                                                                        min="0">
+                                                        </div>
+                                                </div>
                                         </div>
                                 </div>
-                        </div>
+                        </aside>
+
+                        <section class="cards-grid">
+                                <section class="cards-section">
+                                        <h3 class="cards-section__title">Asia</h3>
+                                        <div class="cards-section__list">
+
+                                                <!-- Card 1 -->
+                                                <article class="card">
+                                                        <div class="card__image-wrapper">
+                                                                <img src="src/assets/images/image01.png" alt="Imagen 01"
+                                                                        class="card__image" />
+                                                                <span class="card__tag">Quads</span>
+                                                        </div>
+
+                                                        <div class="card__info">
+                                                                <p class="card__location">
+                                                                        <span class="card__country">Marruecos,
+                                                                                África</span>
+                                                                        <span class="card__days"> · 9 días</span>
+                                                                </p>
+                                                                <h3 class="card__title">Descubre Bangkok con Iberojet
+                                                                </h3>
+                                                        </div>
+
+                                                        <div class="card__footer">
+                                                                <div class="card__price">
+                                                                        <span class="card__label">Desde</span>
+                                                                        <span class="card__amount">248,00 €</span>
+                                                                        <span class="card__desglose">
+                                                                                Ver desglose
+                                                                                <span class="card__chevron"
+                                                                                        style="mask-image:url('src/assets/icons/chevron.svg')"></span>
+                                                                        </span>
+                                                                </div>
+                                                                <button class="card__button">Reservar</button>
+                                                        </div>
+                                                </article>
+
+                                                <!-- Card 2 -->
+                                                <article class="card">
+                                                        <div class="card__image-wrapper">
+                                                                <img src="src/assets/images/image02.png" alt="Imagen 01"
+                                                                        class="card__image" />
+                                                                <span class="card__tag">Quads</span>
+                                                        </div>
+
+                                                        <div class="card__info">
+                                                                <p class="card__location">
+                                                                        <span class="card__country">Marruecos,
+                                                                                África</span>
+                                                                        <span class="card__days"> · 9 días</span>
+                                                                </p>
+                                                                <h3 class="card__title">Descubre Bangkok con Iberojet
+                                                                </h3>
+                                                        </div>
+
+                                                        <div class="card__footer">
+                                                                <div class="card__price">
+                                                                        <span class="card__label">Desde</span>
+                                                                        <span class="card__amount">248,00 €</span>
+                                                                        <span class="card__desglose">
+                                                                                Ver desglose
+                                                                                <span class="card__chevron"
+                                                                                        style="mask-image:url('src/assets/icons/chevron.svg')"></span>
+                                                                        </span>
+                                                                </div>
+                                                                <button class="card__button">Reservar</button>
+                                                        </div>
+                                                </article>
+
+                                                <!-- Card 3 -->
+                                                <article class="card">
+                                                        <div class="card__image-wrapper">
+                                                                <img src="src/assets/images/image03.png" alt="Imagen 01"
+                                                                        class="card__image" />
+                                                                <span class="card__tag">Quads</span>
+                                                        </div>
+
+                                                        <div class="card__info">
+                                                                <p class="card__location">
+                                                                        <span class="card__country">Marruecos,
+                                                                                África</span>
+                                                                        <span class="card__days"> · 9 días</span>
+                                                                </p>
+                                                                <h3 class="card__title">Descubre Bangkok con Iberojet
+                                                                </h3>
+                                                        </div>
+
+                                                        <div class="card__footer">
+                                                                <div class="card__price">
+                                                                        <span class="card__label">Desde</span>
+                                                                        <span class="card__amount">248,00 €</span>
+                                                                        <span class="card__desglose">
+                                                                                Ver desglose
+                                                                                <span class="card__chevron"
+                                                                                        style="mask-image:url('src/assets/icons/chevron.svg')"></span>
+                                                                        </span>
+                                                                </div>
+                                                                <button class="card__button">Reservar</button>
+                                                        </div>
+                                                </article>
+                                        </div>
+                                </section>
+
+                                <!-- Card 4 -->
+                                <div class="cards-section">
+                                        <h3 class="cards-section__title">Asia</h3>
+                                        <section class="cards-section__list">
+                                                <article class="card">
+                                                        <div class="card__image-wrapper">
+                                                                <img src="src/assets/images/image01.png" alt="Imagen 01"
+                                                                        class="card__image" />
+                                                                <span class="card__tag">Quads</span>
+                                                        </div>
+
+                                                        <div class="card__info">
+                                                                <p class="card__location">
+                                                                        <span class="card__country">Marruecos,
+                                                                                África</span>
+                                                                        <span class="card__days"> · 9 días</span>
+                                                                </p>
+                                                                <h3 class="card__title">Descubre Bangkok con Iberojet
+                                                                </h3>
+                                                        </div>
+
+                                                        <div class="card__footer">
+                                                                <div class="card__price">
+                                                                        <span class="card__label">Desde</span>
+                                                                        <span class="card__amount">248,00 €</span>
+                                                                        <span class="card__desglose">
+                                                                                Ver desglose
+                                                                                <span class="card__chevron"
+                                                                                        style="mask-image:url('src/assets/icons/chevron.svg')"></span>
+                                                                        </span>
+                                                                </div>
+                                                                <button class="card__button">Reservar</button>
+                                                        </div>
+                                                </article>
+
+                                                <!-- Card 5 -->
+                                                <article class="card">
+                                                        <div class="card__image-wrapper">
+                                                                <img src="src/assets/images/image02.png" alt="Imagen 01"
+                                                                        class="card__image" />
+                                                                <span class="card__tag">Quads</span>
+                                                        </div>
+
+                                                        <div class="card__info">
+                                                                <p class="card__location">
+                                                                        <span class="card__country">Marruecos,
+                                                                                África</span>
+                                                                        <span class="card__days"> · 9 días</span>
+                                                                </p>
+                                                                <h3 class="card__title">Descubre Bangkok con Iberojet
+                                                                </h3>
+                                                        </div>
+
+                                                        <div class="card__footer">
+                                                                <div class="card__price">
+                                                                        <span class="card__label">Desde</span>
+                                                                        <span class="card__amount">248,00 €</span>
+                                                                        <span class="card__desglose">
+                                                                                Ver desglose
+                                                                                <span class="card__chevron"
+                                                                                        style="mask-image:url('src/assets/icons/chevron.svg')"></span>
+                                                                        </span>
+                                                                </div>
+                                                                <button class="card__button">Reservar</button>
+                                                        </div>
+                                                </article>
+
+                                                <!-- Card 6 -->
+                                                <article class="card">
+                                                        <div class="card__image-wrapper">
+                                                                <img src="src/assets/images/image03.png" alt="Imagen 01"
+                                                                        class="card__image" />
+                                                                <span class="card__tag">Quads</span>
+                                                        </div>
+
+                                                        <div class="card__info">
+                                                                <p class="card__location">
+                                                                        <span class="card__country">Marruecos,
+                                                                                África</span>
+                                                                        <span class="card__days"> · 9 días</span>
+                                                                </p>
+                                                                <h3 class="card__title">Descubre Bangkok con Iberojet
+                                                                </h3>
+                                                        </div>
+
+                                                        <div class="card__footer">
+                                                                <div class="card__price">
+                                                                        <span class="card__label">Desde</span>
+                                                                        <span class="card__amount">248,00 €</span>
+                                                                        <span class="card__desglose">
+                                                                                Ver desglose
+                                                                                <span class="card__chevron"
+                                                                                        style="mask-image:url('src/assets/icons/chevron.svg')"></span>
+                                                                        </span>
+                                                                </div>
+                                                                <button class="card__button">Reservar</button>
+                                                        </div>
+                                                </article>
+                                        </section>
+                                </div>
+
+                                <section class="cards-section">
+                                        <div class="cards-section__list">
+
+                                                <!-- Card 7 -->
+                                                <article class="card">
+                                                        <div class="card__image-wrapper">
+                                                                <img src="src/assets/images/image01.png" alt="Imagen 01"
+                                                                        class="card__image" />
+                                                                <span class="card__tag">Quads</span>
+                                                        </div>
+
+                                                        <div class="card__info">
+                                                                <p class="card__location">
+                                                                        <span class="card__country">Marruecos,
+                                                                                África</span>
+                                                                        <span class="card__days"> · 9
+                                                                                días</span>
+                                                                </p>
+                                                                <h3 class="card__title">Descubre Bangkok
+                                                                        con Iberojet</h3>
+                                                        </div>
+
+                                                        <div class="card__footer">
+                                                                <div class="card__price">
+                                                                        <span class="card__label">Desde</span>
+                                                                        <span class="card__amount">248,00
+                                                                                €</span>
+                                                                        <span class="card__desglose">
+                                                                                Ver desglose
+                                                                                <span class="card__chevron"
+                                                                                        style="mask-image:url('src/assets/icons/chevron.svg')"></span>
+                                                                        </span>
+                                                                </div>
+                                                                <button class="card__button">Reservar</button>
+                                                        </div>
+                                                </article>
+
+                                                <!-- Card 8 -->
+                                                <article class="card">
+                                                        <div class="card__image-wrapper">
+                                                                <img src="src/assets/images/image02.png" alt="Imagen 01"
+                                                                        class="card__image" />
+                                                                <span class="card__tag">Quads</span>
+                                                        </div>
+
+                                                        <div class="card__info">
+                                                                <p class="card__location">
+                                                                        <span class="card__country">Marruecos,
+                                                                                África</span>
+                                                                        <span class="card__days"> · 9
+                                                                                días</span>
+                                                                </p>
+                                                                <h3 class="card__title">Descubre Bangkok
+                                                                        con Iberojet</h3>
+                                                        </div>
+
+                                                        <div class="card__footer">
+                                                                <div class="card__price">
+                                                                        <span class="card__label">Desde</span>
+                                                                        <span class="card__amount">248,00
+                                                                                €</span>
+                                                                        <span class="card__desglose">
+                                                                                Ver desglose
+                                                                                <span class="card__chevron"
+                                                                                        style="mask-image:url('src/assets/icons/chevron.svg')"></span>
+                                                                        </span>
+                                                                </div>
+                                                                <button class="card__button">Reservar</button>
+                                                        </div>
+                                                </article>
+
+                                                <!-- Card 9 -->
+                                                <article class="card">
+                                                        <div class="card__image-wrapper">
+                                                                <img src="src/assets/images/image03.png" alt="Imagen 01"
+                                                                        class="card__image" />
+                                                                <span class="card__tag">Quads</span>
+                                                        </div>
+
+                                                        <div class="card__info">
+                                                                <p class="card__location">
+                                                                        <span class="card__country">Marruecos,
+                                                                                África</span>
+                                                                        <span class="card__days"> · 9
+                                                                                días</span>
+                                                                </p>
+                                                                <h3 class="card__title">Descubre Bangkok
+                                                                        con Iberojet</h3>
+                                                        </div>
+
+                                                        <div class="card__footer">
+                                                                <div class="card__price">
+                                                                        <span class="card__label">Desde</span>
+                                                                        <span class="card__amount">248,00
+                                                                                €</span>
+                                                                        <span class="card__desglose">
+                                                                                Ver desglose
+                                                                                <span class="card__chevron"
+                                                                                        style="mask-image:url('src/assets/icons/chevron.svg')"></span>
+                                                                        </span>
+                                                                </div>
+                                                                <button class="card__button">Reservar</button>
+                                                        </div>
+                                                </article>
+                                        </div>
+                                </section>
+                        </section>
                 </div>
-        </aside>
+        </main>
 </body>
 
 </html>

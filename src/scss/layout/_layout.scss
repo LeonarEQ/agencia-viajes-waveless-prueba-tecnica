@@ -37,7 +37,7 @@ $breakpoint-mobile: 390px;
 .grid {
   display: grid;
   grid-template-columns: repeat(12, 1fr);
-  gap: 24px; 
+  gap: 24px;
 
   @media (max-width: $breakpoint-tablet-large) {
     gap: 20px;
@@ -58,3 +58,32 @@ $breakpoint-mobile: 390px;
     grid-column: span $i;
   }
 }
+
+// Layout principal
+.layout {
+  width: 1440px;  
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto;
+  flex-direction: column;
+  padding-top: 72px;
+  padding-bottom: 72px;
+  gap: 72px; 
+
+  &__content {
+    width: 1128px;    
+    display: flex;
+    justify-content: space-between;  
+    align-items: flex-start; 
+    gap: 24px;
+    
+  }
+
+  // Responsive: filtros arriba en móvil
+  @media (max-width: $breakpoint-tablet-large) {
+    flex-direction: column;
+  }
+}
+
+
