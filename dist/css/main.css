@@ -389,4 +389,238 @@ ol {
   background-color: #622760;
 }
 
+.filter {
+  display: flex;
+  flex-direction: column;
+  width: 264px;
+}
+.filter__title {
+  font: 700 18px/24px "Syne", sans-serif;
+  color: #342e34;
+  margin: 0;
+  width: 264px;
+  height: 80px;
+  padding: 16px 24px;
+  display: flex;
+  align-items: center;
+  border-top-left-radius: 24px;
+  border-top-right-radius: 24px;
+  border-bottom: 1px solid #e0d9e0;
+  background-color: #fbf6f4;
+}
+.filter__body {
+  width: 264px;
+  height: 816px;
+  padding: 12px 24px 32px 24px;
+  background-color: #fbf6f4;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  border-bottom-left-radius: 24px;
+  border-bottom-right-radius: 24px;
+}
+.filter__group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 8px 0;
+  border-bottom: none;
+}
+.filter__toggle {
+  font: 600 16px/20px "Nunito", sans-serif;
+  color: #342e34;
+  background: transparent;
+  border: none;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  width: 100%;
+  padding: 8px 0;
+  cursor: pointer;
+  transition: color 0.2s ease, font 0.2s ease;
+}
+.filter__toggle:hover, .filter__toggle[aria-expanded=true] {
+  font: 700 16px/20px "Nunito", sans-serif;
+  color: #b85c28;
+}
+.filter__toggle:hover .filter__icon, .filter__toggle[aria-expanded=true] .filter__icon {
+  background-color: #b85c28;
+}
+.filter__label {
+  min-height: 0;
+  color: inherit;
+}
+.filter__tooltip {
+  position: relative;
+  align-items: center;
+  cursor: help;
+  flex-shrink: 0;
+}
+.filter__tooltip-icon {
+  width: 12px;
+  height: 12px;
+  display: inline-block;
+  background: currentColor;
+  mask-size: cover;
+}
+.filter__tooltip-text {
+  position: absolute;
+  width: max-content;
+  max-width: 200px;
+  bottom: 125%;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #ffffff;
+  color: #342e34;
+  font: 500 14px/16px "Urbanist", sans-serif;
+  padding: 8px 12px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  white-space: nowrap;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.2s ease;
+  z-index: 10;
+}
+.filter__tooltip-text::after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  border-width: 6px;
+  border-style: solid;
+  border-color: #ffffff transparent transparent transparent;
+}
+.filter__tooltip:hover .filter__tooltip-text, .filter__tooltip:focus-within .filter__tooltip-text {
+  opacity: 1;
+  visibility: visible;
+}
+.filter__icon {
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  background-color: currentColor;
+  mask-size: contain;
+  mask-repeat: no-repeat;
+  mask-position: center;
+}
+.filter__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.filter__option {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.filter__checkbox {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+.filter__box {
+  width: 18px;
+  height: 18px;
+  border: 1px solid #622760;
+  border-radius: 2px;
+  background: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s, border-color 0.2s;
+}
+.filter__box .filter__icon {
+  width: 12px;
+  height: 12px;
+  background: transparent;
+}
+.filter__checkbox:checked + .filter__box {
+  background: #ff8f50;
+  border-color: #622760;
+}
+.filter__checkbox:checked + .filter__box .filter__icon {
+  background: #622760;
+  mask-size: 12px;
+  mask-repeat: no-repeat;
+  mask-position: center;
+}
+.filter__text {
+  position: relative;
+  display: inline-block;
+  white-space: nowrap;
+  font: 600 14px/20px "Nunito", sans-serif;
+  color: #342e34;
+}
+.filter__text::before {
+  content: attr(data-text);
+  font: 700 14px/20px "Nunito", sans-serif;
+  visibility: hidden;
+  display: block;
+  height: 0;
+  overflow: hidden;
+}
+.filter__checkbox:checked ~ .filter__text {
+  font: 700 14px/20px "Nunito", sans-serif;
+  color: #471f45;
+}
+.filter__more {
+  margin-top: 4px;
+}
+.filter__link {
+  font: 600 14px/20px "Nunito", sans-serif;
+  color: #622760;
+  text-decoration: underline;
+  cursor: pointer;
+}
+.filter__link:hover, .filter__link:focus-visible {
+  color: #471f45;
+}
+.filter__range {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.filter__range-label {
+  font: 500 14px/20px "Nunito", sans-serif;
+  color: #342e34;
+}
+.filter__input-wrapper {
+  width: 216px;
+  min-height: 48px;
+  max-height: 48px;
+  border: 1px solid #622760;
+  border-radius: 208px;
+  background-color: #ffffff;
+  display: flex;
+  align-items: center;
+  padding: 0 12px;
+  gap: 8px;
+}
+.filter__input-icon {
+  width: 16px;
+  height: 16px;
+  background-color: #342e34;
+  mask-repeat: no-repeat;
+  mask-position: center;
+  mask-size: contain;
+}
+.filter__input {
+  border: none;
+  background: transparent;
+  font: 500 14px/20px "Nunito", sans-serif;
+  color: #342e34;
+  flex: 1;
+}
+.filter__input:focus {
+  outline: none;
+}
+.filter__input::placeholder {
+  color: #817781;
+}
+
 /*# sourceMappingURL=main.css.map */

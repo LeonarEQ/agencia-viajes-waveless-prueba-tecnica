@@ -82,17 +82,17 @@ $btn-slider-nav-icon-default: $icon-white-default;
 $btn-slider-nav-icon-hover: $icon-white-hover;
 
 // Button / Show Filter
-$show-filter-text-default: $fg-text-on-light-default;
-$show-filter-text-hover: $fg-text-on-light-hover;
+$btn-show-filter-text-default: $fg-text-on-light-default;
+$btn-show-filter-text-hover: $fg-text-on-light-hover;
 
-$show-filter-icon-default: $icon-black-default;
-$show-filter-icon-hover: $icon-black-hover;
+$btn-show-filter-icon-default: $icon-black-default;
+$btn-show-filter-icon-hover: $icon-black-hover;
 
-$show-filter-background-default: $bg-secondary-light-default;
-$show-filter-background-hover: $bg-secondary-light-hover;
+$btn-show-filter-background-default: $bg-secondary-light-default;
+$btn-show-filter-background-hover: $bg-secondary-light-hover;
 
-$show-filter-border-default: $border-medium-default;
-$show-filter-border-hover: $border-medium-hover;
+$btn-show-filter-border-default: $border-medium-default;
+$btn-show-filter-border-hover: $border-medium-hover;
 
 // Tag
 $tag-primary-background: $bg-secondary-medium-default;
@@ -113,65 +113,65 @@ $indicator-slider-border-default: $border-white-default;
 $indicator-slider-border-hover: $border-light-hover;
 
 // Form / Text Input
-$input-background-default: $bg-white-default;
-$input-background-hover: $bg-white-default;
-$input-background-focus: $bg-white-default;
-$input-background-focus-hover: $bg-white-default;
-$input-background-disabled: $bg-input-disabled;
+$form-text-input-background-default: $bg-white-default;
+$form-text-input-background-hover: $bg-white-default;
+$form-text-input-background-focus: $bg-white-default;
+$form-text-input-background-focus-hover: $bg-white-default;
+$form-text-input-background-disabled: $bg-input-disabled;
 
-$input-border-default: $border-primary-dark-default;
-$input-border-hover: $border-primary-dark-hover;
-$input-border-focus: $border-primary-dark-default;
-$input-border-focus-hover: $border-primary-dark-hover;
-$input-border-disabled: $border-input-disabled;
+$form-text-input-border-default: $border-primary-dark-default;
+$form-text-input-border-hover: $border-primary-dark-hover;
+$form-text-input-border-focus: $border-primary-dark-default;
+$form-text-input-border-focus-hover: $border-primary-dark-hover;
+$form-text-input-border-disabled: $border-input-disabled;
 
-$input-label-default: $fg-secondary-dark-default;
-$input-label-hover: $fg-secondary-dark-hover;
-$input-label-focus: $fg-secondary-dark-default;
-$input-label-focus-hover: $fg-secondary-dark-hover;
-$input-label-disabled: $fg-input-light-disabled;
+$form-text-input-label-default: $fg-secondary-dark-default;
+$form-text-input-label-hover: $fg-secondary-dark-hover;
+$form-text-input-label-focus: $fg-secondary-dark-default;
+$form-text-input-label-focus-hover: $fg-secondary-dark-hover;
+$form-text-input-label-disabled: $fg-input-light-disabled;
 
-$input-placeholder-default: $fg-medium-light-default;
-$input-placeholder-hover: $fg-medium-light-hover;
-$input-placeholder-focus: $border-input-disabled;
-$input-placeholder-focus-hover: $border-input-disabled;
-$input-placeholder-disabled: $fg-input-light-disabled;
+$form-text-input-placeholder-default: $fg-medium-light-default;
+$form-text-input-placeholder-hover: $fg-medium-light-hover;
+$form-text-input-placeholder-focus: $border-input-disabled;
+$form-text-input-placeholder-focus-hover: $border-input-disabled;
+$form-text-input-placeholder-disabled: $fg-input-light-disabled;
 
-$input-text-default: $fg-text-on-light-default;
-$input-text-hover: $fg-text-on-light-hover;
-$input-text-focus: $fg-text-on-light-default;
-$input-text-focus-hover: $fg-text-on-light-hover;
+$form-text-input-text-default: $fg-text-on-light-default;
+$form-text-input-text-hover: $fg-text-on-light-hover;
+$form-text-input-text-focus: $fg-text-on-light-default;
+$form-text-input-text-focus-hover: $fg-text-on-light-hover;
 
-$input-icon-default: $icon-primary-dark-default;
-$input-icon-hover: $icon-primary-dark-hover;
-$input-icon-focus: $icon-primary-dark-default;
-$input-icon-focus-hover: $icon-primary-dark-hover;
-$input-icon-disabled: $icon-disabled;
+$form-text-input-icon-default: $icon-primary-dark-default;
+$form-text-input-icon-hover: $icon-primary-dark-hover;
+$form-text-input-icon-focus: $icon-primary-dark-default;
+$form-text-input-icon-focus-hover: $icon-primary-dark-hover;
+$form-text-input-icon-disabled: $icon-disabled;
 
-$input-chevron-default: $icon-primary-dark-default;
-$input-chevron-hover: $icon-primary-dark-hover;
-$input-chevron-focus: $icon-primary-dark-default;
-$input-chevron-focus-hover: $icon-primary-dark-hover;
-$input-chevron-disabled: $icon-disabled;
+$form-text-input-chevron-default: $icon-primary-dark-default;
+$form-text-input-chevron-hover: $icon-primary-dark-hover;
+$form-text-input-chevron-focus: $icon-primary-dark-default;
+$form-text-input-chevron-focus-hover: $icon-primary-dark-hover;
+$form-text-input-chevron-disabled: $icon-disabled;
 
 // Form / Checkbox
-$checkbox-box-background-default: $bg-white-default;
-$checkbox-box-background-hover: $bg-white-default;
-$checkbox-box-background-selected: $bg-secondary-medium-default;
-$checkbox-box-background-selected-hover: $bg-secondary-medium-hover;
+$form-checkbox-box-background-default: $bg-white-default;
+$form-checkbox-box-background-hover: $bg-white-default;
+$form-checkbox-box-background-selected: $bg-secondary-medium-default;
+$form-checkbox-box-background-selected-hover: $bg-secondary-medium-hover;
 
-$checkbox-check-icon-default: $icon-primary-dark-default;
-$checkbox-check-icon-hover: $icon-primary-dark-hover;
+$form-checkbox-check-icon-default: $icon-primary-dark-default;
+$form-checkbox-check-icon-hover: $icon-primary-dark-hover;
 
-$checkbox-box-border-default: $border-primary-dark-default;
-$checkbox-box-border-hover: $border-primary-dark-hover;
-$checkbox-box-border-selected: $border-primary-dark-default;
-$checkbox-box-border-selected-hover: $border-primary-dark-hover;
+$form-checkbox-box-border-default: $border-primary-dark-default;
+$form-checkbox-box-border-hover: $border-primary-dark-hover;
+$form-checkbox-box-border-selected: $border-primary-dark-default;
+$form-checkbox-box-border-selected-hover: $border-primary-dark-hover;
 
-$checkbox-text-default: $fg-on-white-default;
-$checkbox-text-hover: $fg-on-white-hover;
-$checkbox-text-selected: $fg-on-white-default;
-$checkbox-foreground-selected-hover: $fg-on-white-hover;
+$form-checkbox-text-default: $fg-on-white-default;
+$form-checkbox-text-hover: $fg-on-white-hover;
+$form-checkbox-text-selected: $fg-on-white-default;
+$form-checkbox-foreground-selected-hover: $fg-on-white-hover;
 
 // Card
 $card-background-default: $bg-white-default;

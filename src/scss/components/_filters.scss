@@ -1,0 +1,275 @@
+@use "../abstracts/variables.global" as *;
+@use "../abstracts/variables.semantic" as *;
+@use "../abstracts/variables.components" as *;
+@use "../abstracts/typography" as *;
+
+.filter {
+        display: flex;
+        flex-direction: column;
+        width: 264px;
+
+        &__title {
+                font: $font-filter-title;
+                color: $tab-navbar-text-default;
+                margin: 0;
+                width: 264px;
+                height: 80px;
+                padding: 16px 24px;
+                display: flex;
+                align-items: center;
+                border-top-left-radius: 24px;
+                border-top-right-radius: 24px;
+                border-bottom: 1px solid $filter-divisor;
+                background-color: $btn-show-filter-background-default;
+        }
+
+        &__body {
+                width: 264px;
+                height: 816px;
+                padding: 12px 24px 32px 24px;
+                background-color: $btn-show-filter-background-default;
+                display: flex;
+                flex-direction: column;
+                gap: 12px;
+                border-bottom-left-radius: 24px;
+                border-bottom-right-radius: 24px;
+        }
+
+        &__group {
+                display: flex;
+                flex-direction: column;
+                gap: 8px;
+                padding: 8px 0;
+                border-bottom: none;
+        }
+
+        &__toggle {
+                font: $font-filter-group-name;
+                color: $filter-name-text-default;
+                background: transparent;
+                border: none;
+                display: flex;                
+                gap: 8px;
+                align-items: center;
+                width: 100%;
+                padding: 8px 0;
+                cursor: pointer;
+                transition: color 0.2s ease, font 0.2s ease;
+
+                &:hover,
+                &[aria-expanded="true"] {
+                        font: $font-filter-group-name-active;
+                        color: $filter-name-text-open;
+
+                        .filter__icon {
+                                background-color: $filter-name-text-open;
+                        }
+                }
+        }
+
+        &__label {               
+                min-height: 0;
+                color: inherit;
+        }
+
+        &__tooltip {
+              
+                position: relative;
+                align-items: center;           
+                cursor: help;
+                flex-shrink: 0;
+
+                &-icon {
+                        width: 12px;
+                        height: 12px;
+                        display: inline-block;
+                        background: currentColor;
+                        mask-size: cover;
+                }
+
+                &-text {
+                        position: absolute;
+                        width: max-content;
+                        max-width: 200px;
+                        bottom: 125%;
+                        left: 50%;
+                        transform: translateX(-50%);
+                        background: $color-basic-000-white;
+                        color: $color-basic-800;
+                        font: $font-tooltip;
+                        padding: 8px 12px;
+                        border-radius: 8px;
+                        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+                        white-space: nowrap;
+                        opacity: 0;
+                        visibility: hidden;
+                        transition: opacity 0.2s ease;
+                        z-index: 10;
+
+                        &::after {
+                                content: "";
+                                position: absolute;
+                                top: 100%;
+                                left: 50%;
+                                transform: translateX(-50%);
+                                border-width: 6px;
+                                border-style: solid;
+                                border-color: $color-basic-000-white transparent transparent transparent;
+                        }
+                }
+
+                &:hover .filter__tooltip-text,
+                &:focus-within .filter__tooltip-text {
+                        opacity: 1;
+                        visibility: visible;
+                }
+        }
+
+        &__icon {
+                flex-shrink: 0;
+                width: 24px;
+                height: 24px;              
+                background-color: currentColor;
+                mask-size: contain;
+                mask-repeat: no-repeat;
+                mask-position: center;
+        }
+
+        &__list {
+                list-style: none;
+                margin: 0;
+                padding: 0;
+                display: flex;
+                flex-direction: column;
+                gap: 24px;
+        }
+
+        &__option {
+                display: flex;
+                align-items: center;
+                gap: 12px;                
+        }
+
+        &__checkbox {
+                position: absolute;
+                opacity: 0;
+                pointer-events: none;
+        }
+
+        &__box {
+                width: 18px;
+                height: 18px;
+                border: 1px solid $form-checkbox-box-border-default;
+                border-radius: 2px;
+                background: $form-checkbox-box-background-default;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                transition: background 0.2s, border-color 0.2s;
+
+                .filter__icon {
+                        width: 12px;
+                        height: 12px;
+                        background: transparent;
+                }
+        }
+
+        &__checkbox:checked+.filter__box {
+                background: $form-checkbox-box-background-selected;
+                border-color: $form-checkbox-box-border-default;
+
+                .filter__icon {
+                        background: $form-checkbox-check-icon-default;
+                        mask-size: 12px;
+                        mask-repeat: no-repeat;
+                        mask-position: center;
+                }
+        }
+
+        &__text {
+                position: relative;
+                display: inline-block;
+                white-space: nowrap;
+                font: $font-filter-item;
+                color: $tab-navbar-text-default;                             
+              
+                &::before {
+                        content: attr(data-text);
+                        font: $font-filter-item-active;
+                        visibility: hidden;
+                        display: block;
+                        height: 0;
+                        overflow: hidden;
+                }
+        }
+
+        &__checkbox:checked~.filter__text {
+                font: $font-filter-item-active;
+                color: $fg-primary-dark-hover;               
+        }
+
+        &__more {
+                margin-top: 4px;
+        }
+
+        &__link {
+                font: $font-filter-see-more;
+                color: $fg-link-default;
+                text-decoration: underline;
+                cursor: pointer;
+
+                &:hover,
+                &:focus-visible {
+                        color: $fg-link-hover;
+                }
+        }
+
+        &__range {
+                display: flex;
+                flex-direction: column;
+                gap: 12px;
+        }
+
+        &__range-label {
+                font: $font-filter-minmax;
+                color: $tab-navbar-text-default;
+        }
+
+        &__input-wrapper {
+                width: 216px;
+                min-height: 48px;
+                max-height: 48px;
+                border: 1px solid $form-text-input-border-default;
+                border-radius: 208px;
+                background-color: $form-text-input-background-default;
+                display: flex;
+                align-items: center;
+                padding: 0 12px;
+                gap: 8px;
+        }
+
+        &__input-icon {
+                width: 16px;
+                height: 16px;
+                background-color: $tab-navbar-text-default;
+                mask-repeat: no-repeat;
+                mask-position: center;
+                mask-size: contain;
+        }
+
+        &__input {
+                border: none;
+                background: transparent;
+                font: $font-filter-minmax;
+                color: $tab-navbar-text-default;
+                flex: 1;
+
+                &:focus {
+                        outline: none;
+                }
+
+                &::placeholder {
+                        color: $form-text-input-placeholder-default;
+                }
+        }
+}
