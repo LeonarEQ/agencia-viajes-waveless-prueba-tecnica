@@ -1,0 +1,122 @@
+@use "../abstracts/variables.global" as *;
+@use "../abstracts/variables.semantic" as *;
+@use "../abstracts/variables.components" as *;
+@use "../abstracts/typography" as *;
+
+.modal {        
+        position: absolute;         
+        top: 98%;       
+        z-index: 9999;
+        left: 5%;          
+        width: 400px;
+        height: 304px;
+        border-radius: 24px;
+        background: #fff;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        display: flex;
+        flex-direction: column;
+        overflow: hidden;
+
+        &.is-visible {
+                display: block;
+        }
+
+        &__header {
+                width: 100%;
+                height: 56px;
+                padding: 16px;
+                background: $overlay-top-bar-default;
+                border-bottom: 1px solid $overlay-border-default;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+        }
+
+        &__title {
+                font: $font-modal-title;
+                color: $overlay-bar-text-default;
+                margin: 0;
+        }
+
+        &__close {
+                border: none;
+                cursor: pointer;
+                width: 24px;
+                height: 24px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                background: transparent;
+                color: #000;
+
+                .modal__icon {
+                        width: 14.5px;
+                        height: 14.5px;
+                        background: black;
+                        mask-repeat: no-repeat;
+                        mask-position: center;
+                        mask-size: contain;
+                }
+        }
+
+        &__body {
+                width: 100%;
+                height: 184px;
+                padding: 24px;
+                display: flex;
+                flex-direction: column;
+                gap: 20px;
+        }
+
+        &__location {
+                margin: 0;
+
+                .modal__country {
+                        font: $font-modal-country;
+                        color: $overlay-title-default;
+                }
+
+                .modal__days {
+                        font: $font-modal-days;
+                        color: $overlay-bar-text-default;
+                }
+        }
+
+        &__row {
+                display: flex;
+                justify-content: space-between;
+                font-size: 0;
+
+                .modal__label {
+                        font: $font-modal-item;
+                        color: $overlay-bar-text-default;
+                }
+
+                .modal__value {
+                        font: $font-modal-price;
+                        color: $overlay-bar-text-default;
+                }
+        }
+
+        &__footer {
+                width: 100%;
+                height: 64px;
+                padding: 20px 24px;
+                background: $overlay-bottom-bar-default;
+                border-top: 1px solid $overlay-border-default;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+
+                .modal__final-label {
+                        font: $font-modal-total;
+                        color: $overlay-bar-text-default;
+                }
+
+                .modal__final-value {
+                        font: $font-modal-total;
+                        color: $overlay-bar-text-default;
+                        text-align: right;
+                }
+        }
+}

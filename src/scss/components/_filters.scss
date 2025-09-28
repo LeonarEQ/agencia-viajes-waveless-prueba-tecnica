@@ -7,6 +7,10 @@
         display: flex;
         flex-direction: column;
         width: 264px;
+        height: 976px;
+        padding-top: 40px;
+        padding-bottom: 24px;
+        border-radius: 24px;
 
         &__title {
                 font: $font-filter-title;
@@ -41,6 +45,17 @@
                 gap: 8px;
                 padding: 8px 0;
                 border-bottom: none;
+
+                .filter__list {
+                        margin: 0;
+                        padding: 12px 16px;
+                        list-style: none;
+                        display: flex;
+                        flex-direction: column;
+                        gap: 19px;
+                        background-color: $btn-show-filter-background-default;
+                        border-radius: 8px;
+                }
         }
 
         &__toggle {
@@ -48,7 +63,8 @@
                 color: $filter-name-text-default;
                 background: transparent;
                 border: none;
-                display: flex;                
+                display: flex;
+                justify-content: space-between;
                 gap: 8px;
                 align-items: center;
                 width: 100%;
@@ -65,17 +81,37 @@
                                 background-color: $filter-name-text-open;
                         }
                 }
+
+                .filter__label-wrapper {
+                        display: flex;
+                        align-items: center;
+                        gap: 8px;
+                }
+
+                .filter__arrow {
+                        width: 16px;
+                        height: 16px;
+                        background: currentColor;
+                        mask-repeat: no-repeat;
+                        mask-position: center;
+                        mask-size: contain;
+                        transform: rotate(180deg);
+                        transition: transform 0.2s ease;
+                }
+
+                &[aria-expanded="true"] .filter__arrow {
+                        transform: rotate(270deg);
+                }
         }
 
-        &__label {               
+        &__label {
                 min-height: 0;
                 color: inherit;
         }
 
         &__tooltip {
-              
                 position: relative;
-                align-items: center;           
+                align-items: center;
                 cursor: help;
                 flex-shrink: 0;
 
@@ -90,14 +126,14 @@
                 &-text {
                         position: absolute;
                         width: max-content;
-                        max-width: 200px;
-                        bottom: 125%;
+                        max-width: 100px;
+                        bottom: 100%;
                         left: 50%;
                         transform: translateX(-50%);
                         background: $color-basic-000-white;
                         color: $color-basic-800;
                         font: $font-tooltip;
-                        padding: 8px 12px;
+                        padding: 6px 10px;
                         border-radius: 8px;
                         box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
                         white-space: nowrap;
@@ -123,12 +159,20 @@
                         opacity: 1;
                         visibility: visible;
                 }
+
+
         }
+
+        .filter__option input[value="buceo"]~.filter__tooltip .filter__tooltip-text {
+                opacity: 1;
+                visibility: visible;
+        }
+
 
         &__icon {
                 flex-shrink: 0;
                 width: 24px;
-                height: 24px;              
+                height: 24px;
                 background-color: currentColor;
                 mask-size: contain;
                 mask-repeat: no-repeat;
@@ -147,7 +191,7 @@
         &__option {
                 display: flex;
                 align-items: center;
-                gap: 12px;                
+                gap: 12px;
         }
 
         &__checkbox {
@@ -191,8 +235,8 @@
                 display: inline-block;
                 white-space: nowrap;
                 font: $font-filter-item;
-                color: $tab-navbar-text-default;                             
-              
+                color: $tab-navbar-text-default;
+
                 &::before {
                         content: attr(data-text);
                         font: $font-filter-item-active;
@@ -205,7 +249,7 @@
 
         &__checkbox:checked~.filter__text {
                 font: $font-filter-item-active;
-                color: $fg-primary-dark-hover;               
+                color: $fg-primary-dark-hover;
         }
 
         &__more {

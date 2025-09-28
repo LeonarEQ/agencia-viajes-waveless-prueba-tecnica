@@ -417,6 +417,10 @@ ol {
   display: flex;
   flex-direction: column;
   width: 264px;
+  height: 976px;
+  padding-top: 40px;
+  padding-bottom: 24px;
+  border-radius: 24px;
 }
 .filter__title {
   font: 700 18px/24px "Syne", sans-serif;
@@ -450,12 +454,23 @@ ol {
   padding: 8px 0;
   border-bottom: none;
 }
+.filter__group .filter__list {
+  margin: 0;
+  padding: 12px 16px;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 19px;
+  background-color: #fbf6f4;
+  border-radius: 8px;
+}
 .filter__toggle {
   font: 600 16px/20px "Nunito", sans-serif;
   color: #342e34;
   background: transparent;
   border: none;
   display: flex;
+  justify-content: space-between;
   gap: 8px;
   align-items: center;
   width: 100%;
@@ -469,6 +484,24 @@ ol {
 }
 .filter__toggle:hover .filter__icon, .filter__toggle[aria-expanded=true] .filter__icon {
   background-color: #b85c28;
+}
+.filter__toggle .filter__label-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.filter__toggle .filter__arrow {
+  width: 16px;
+  height: 16px;
+  background: currentColor;
+  mask-repeat: no-repeat;
+  mask-position: center;
+  mask-size: contain;
+  transform: rotate(180deg);
+  transition: transform 0.2s ease;
+}
+.filter__toggle[aria-expanded=true] .filter__arrow {
+  transform: rotate(270deg);
 }
 .filter__label {
   min-height: 0;
@@ -490,14 +523,14 @@ ol {
 .filter__tooltip-text {
   position: absolute;
   width: max-content;
-  max-width: 200px;
-  bottom: 125%;
+  max-width: 100px;
+  bottom: 100%;
   left: 50%;
   transform: translateX(-50%);
   background: #ffffff;
   color: #342e34;
   font: 500 14px/16px "Urbanist", sans-serif;
-  padding: 8px 12px;
+  padding: 6px 10px;
   border-radius: 8px;
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
   white-space: nowrap;
@@ -517,6 +550,10 @@ ol {
   border-color: #ffffff transparent transparent transparent;
 }
 .filter__tooltip:hover .filter__tooltip-text, .filter__tooltip:focus-within .filter__tooltip-text {
+  opacity: 1;
+  visibility: visible;
+}
+.filter .filter__option input[value=buceo] ~ .filter__tooltip .filter__tooltip-text {
   opacity: 1;
   visibility: visible;
 }
@@ -672,11 +709,11 @@ ol {
 }
 
 .card {
+  position: relative;
   width: auto;
   display: flex;
   flex-direction: column;
   border-radius: 24px;
-  overflow: hidden;
   background: #fff;
   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
 }
@@ -765,13 +802,14 @@ ol {
 .card__price .card__desglose:hover {
   color: #471f45;
 }
-.card__price .card__desglose .card__chevron {
+.card__price .card__desglose .card__arrow {
   width: 12px;
   height: 12px;
   background: currentColor;
   mask-size: contain;
   mask-repeat: no-repeat;
   mask-position: center;
+  transform: rotate(270deg);
 }
 .card__button {
   width: 113px;
@@ -787,6 +825,109 @@ ol {
 }
 .card__button:hover {
   background: #f6f7f8;
+}
+
+.modal {
+  position: absolute;
+  top: 98%;
+  z-index: 9999;
+  left: 5%;
+  width: 400px;
+  height: 304px;
+  border-radius: 24px;
+  background: #fff;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+.modal.is-visible {
+  display: block;
+}
+.modal__header {
+  width: 100%;
+  height: 56px;
+  padding: 16px;
+  background: #fbf6f4;
+  border-bottom: 1px solid #e0d9e0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.modal__title {
+  font: 700 18px/24px "Nunito", sans-serif;
+  color: #342e34;
+  margin: 0;
+}
+.modal__close {
+  border: none;
+  cursor: pointer;
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  color: #000;
+}
+.modal__close .modal__icon {
+  width: 14.5px;
+  height: 14.5px;
+  background: black;
+  mask-repeat: no-repeat;
+  mask-position: center;
+  mask-size: contain;
+}
+.modal__body {
+  width: 100%;
+  height: 184px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.modal__location {
+  margin: 0;
+}
+.modal__location .modal__country {
+  font: 700 18px/24px "Syne", sans-serif;
+  color: #622760;
+}
+.modal__location .modal__days {
+  font: 500 18px/24px "Syne", sans-serif;
+  color: #342e34;
+}
+.modal__row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0;
+}
+.modal__row .modal__label {
+  font: 500 18px/20px "Nunito", sans-serif;
+  color: #342e34;
+}
+.modal__row .modal__value {
+  font: 700 18px/20px "Nunito", sans-serif;
+  color: #342e34;
+}
+.modal__footer {
+  width: 100%;
+  height: 64px;
+  padding: 20px 24px;
+  background: #fbf6f4;
+  border-top: 1px solid #e0d9e0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.modal__footer .modal__final-label {
+  font: 700 22px/24px "Nunito", sans-serif;
+  color: #342e34;
+}
+.modal__footer .modal__final-value {
+  font: 700 22px/24px "Nunito", sans-serif;
+  color: #342e34;
+  text-align: right;
 }
 
 /*# sourceMappingURL=main.css.map */
