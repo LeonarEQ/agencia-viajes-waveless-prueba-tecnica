@@ -10,11 +10,11 @@
         gap: 32px;
         width: 100%;
 
-          @media (max-width: $breakpoint-tablet-large) {
-    max-width: $breakpoint-tablet-large; 
-    padding-left: 12px;
-    padding-right: 12px;
-  }
+        @media (max-width: $breakpoint-tablet-large) {
+                max-width: $breakpoint-tablet-large;
+                padding-left: 12px;
+                padding-right: 12px;
+        }
 }
 
 .cards-section {
@@ -33,6 +33,11 @@
                 display: grid;
                 grid-template-columns: repeat(3, 1fr);
                 gap: 24px;
+
+        @media (max-width: $breakpoint-tablet-small) {
+        grid-template-columns: repeat(2, 1fr); 
+        gap: 16px;
+  }
         }
 }
 

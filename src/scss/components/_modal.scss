@@ -2,6 +2,7 @@
 @use "../abstracts/variables.semantic" as *;
 @use "../abstracts/variables.components" as *;
 @use "../abstracts/typography" as *;
+@use "../layout/layout" as *;
 
 .modal {        
         position: absolute;         
@@ -16,6 +17,11 @@
         display: flex;
         flex-direction: column;
         overflow: hidden;
+
+        @media (max-width: $breakpoint-tablet-small) {
+                left: 100%;
+                transform: translateX(-100%);            
+        }
 
         &.is-visible {
                 display: block;

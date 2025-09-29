@@ -72,12 +72,11 @@ $breakpoint-mobile: 390px;
   padding-bottom: 72px;
   gap: 72px;
 
-  @media (max-width: $breakpoint-tablet-large) {
-    max-width: $breakpoint-tablet-large;
+  @media (max-width: $breakpoint-tablet-large) {   
     gap: 12px;
     padding-left: 36px;
     padding-right: 36px;
-     padding-top: 12px;
+    padding-top: 12px;
   }
 
   &__content {
@@ -88,12 +87,11 @@ $breakpoint-mobile: 390px;
     align-items: flex-start;
     gap: 24px;
 
-    @media (max-width: $breakpoint-tablet-large) {
-      max-width: $breakpoint-tablet-large;
+    @media (max-width: $breakpoint-tablet-large) {     
       padding-left: 24px;
       padding-right: 24px;
-     
+
     }
 
-  } 
+  }
 }
