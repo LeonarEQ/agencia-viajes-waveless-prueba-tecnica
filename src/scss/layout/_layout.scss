@@ -2,7 +2,7 @@
 
 // Breakpoints
 $breakpoint-desktop: 1440px;
-$breakpoint-tablet-large: 959px;
+$breakpoint-tablet-large: 1023px;
 $breakpoint-tablet-small: 744px;
 $breakpoint-mobile: 390px;
 
@@ -61,7 +61,8 @@ $breakpoint-mobile: 390px;
 
 // Layout principal
 .layout {
-  width: 1440px;  
+  width: 100%;
+  max-width: $breakpoint-desktop;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -69,21 +70,30 @@ $breakpoint-mobile: 390px;
   flex-direction: column;
   padding-top: 72px;
   padding-bottom: 72px;
-  gap: 72px; 
+  gap: 72px;
+
+  @media (max-width: $breakpoint-tablet-large) {
+    max-width: $breakpoint-tablet-large;
+    gap: 12px;
+    padding-left: 36px;
+    padding-right: 36px;
+     padding-top: 12px;
+  }
 
   &__content {
-    width: 1128px;    
+    width: 100%;
+    max-width: 1128px;
     display: flex;
-    justify-content: space-between;  
-    align-items: flex-start; 
+    justify-content: space-between;
+    align-items: flex-start;
     gap: 24px;
-    
-  }
 
-  // Responsive: filtros arriba en móvil
-  @media (max-width: $breakpoint-tablet-large) {
-    flex-direction: column;
-  }
+    @media (max-width: $breakpoint-tablet-large) {
+      max-width: $breakpoint-tablet-large;
+      padding-left: 24px;
+      padding-right: 24px;
+     
+    }
+
+  } 
 }
-
-

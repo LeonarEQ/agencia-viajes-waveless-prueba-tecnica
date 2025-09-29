@@ -2,11 +2,16 @@
 @use "../abstracts/variables.semantic" as *;
 @use "../abstracts/variables.components" as *;
 @use "../abstracts/typography" as *;
+@use "../layout/layout" as *;
 
 
 .header {
         background-color: $navbar-background-default;
         border-bottom: 1px solid $navbar-border-default;
+
+        @media (max-width: $breakpoint-tablet-large) {
+                padding: 0 12px;
+        }
 
         .container {
                 display: flex;
@@ -14,7 +19,11 @@
                 justify-content: space-between;
                 height: 80px;
                 padding: 0 32px;
+
+                @media (max-width: $breakpoint-tablet-large) {
+                padding: 0 18px;
         }
+        }  
 
         &__logo {
                 display: flex;
@@ -22,7 +31,7 @@
 
                 img {
                         height: 32px;
-                        width: 144.7px;                        
+                        width: 144.7px;
                 }
         }
 
@@ -43,6 +52,10 @@
                 margin: 0;
                 padding: 0;
                 height: 100%;
+
+                @media (max-width: $breakpoint-tablet-large) {
+                gap: 0;
+        }
         }
 
         &__link {
@@ -96,6 +109,13 @@
                 height: 24px;
                 display: inline-block;
                 background: currentColor;
-                mask-size: cover;               
+                mask-size: cover;
+        }
+
+        &__icon-empty {
+                width: 24px;
+                height: 24px;
+                display: inline-block;
+                background: none;                
         }
 }
