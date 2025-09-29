@@ -2,6 +2,7 @@
 @use "../abstracts/variables.semantic" as *;
 @use "../abstracts/variables.components" as *;
 @use "../abstracts/typography" as *;
+@use "../layout/layout" as *;
 
 
 .hero {
@@ -28,16 +29,29 @@
     min-height: 326px;
     gap: 1.5rem;
     text-align: center;
+
+    @media (max-width: $breakpoint-tablet-small) {
+      width: 310px;
+      padding: 32px 40px;
+    }
   }
 
   &__title {
     font: $font-hero-title;
     color: $hero-title-default;
+
+    @media (max-width: $breakpoint-tablet-small) {
+      font: 700 36px/40px $font-secondary;
+    }
   }
 
   &__subtitle {
     font: $font-hero-subtitle;
     color: $hero-subtitle-default;
+
+    @media (max-width: $breakpoint-tablet-small) {
+      font: 500 24px/28px $font-primary;
+    }
   }
 
   &__cta {

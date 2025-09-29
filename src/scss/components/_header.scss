@@ -7,7 +7,11 @@
 
 .header {
         background-color: $navbar-background-default;
-        border-bottom: 1px solid $navbar-border-default;      
+        border-bottom: 1px solid $navbar-border-default;
+        
+        @media (max-width: $breakpoint-mobile) {
+                        width: 100%;                        
+                }
 
         .container {
                 display: flex;

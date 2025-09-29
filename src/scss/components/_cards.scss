@@ -5,177 +5,219 @@
 @use "../layout/layout" as *;
 
 .cards-grid {
-        display: grid;
-        flex-direction: column;
-        gap: 32px;
-        width: 100%;
+  display: grid;
+  flex-direction: column;
+  gap: 32px;
+  width: 100%;
 
-        @media (max-width: $breakpoint-tablet-large) {
-                max-width: $breakpoint-tablet-large;
-                padding-left: 12px;
-                padding-right: 12px;
-        }
+  @media (max-width: $breakpoint-tablet-large) {
+    max-width: $breakpoint-tablet-large;
+    padding-left: 12px;
+    padding-right: 12px;
+  }
 }
 
 .cards-section {
-        grid-column: 1 / -1;
-        display: flex;
-        flex-direction: column;
-        gap: 16px;
+  grid-column: 1 / -1;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
 
-        &__title {
-                font: 600 22px/24px $font-secondary;
-                color: $btn-show-filter-text-default;
-                margin: 0;
-        }
-
-        &__list {
-                display: grid;
-                grid-template-columns: repeat(3, 1fr);
-                gap: 24px;
-
-        @media (max-width: $breakpoint-tablet-small) {
-        grid-template-columns: repeat(2, 1fr); 
-        gap: 16px;
+  &__title {
+    font: 600 22px/24px $font-secondary;
+    color: $btn-show-filter-text-default;
+    margin: 0;
   }
-        }
+
+  &__list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+
+    @media (max-width: $breakpoint-tablet-small) {
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+    }
+
+    @media (max-width: $breakpoint-mobile) {
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+  }
 }
 
-
 .card {
-        position: relative;
-        width: auto;
-        display: flex;
-        flex-direction: column;
-        border-radius: 24px;
-        background: #fff;
-        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  position: relative;
+  width: auto;
+  display: flex;
+  flex-direction: column;
+  border-radius: 24px;
+  background: #fff;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
 
-        &__image-wrapper {
-                position: relative;
-                width: 100%;
-                height: auto;
-                aspect-ratio: 264 / 188;
-                border-top-left-radius: 24px;
-                border-top-right-radius: 24px;
-                overflow: hidden;
-        }
+  &__image-wrapper {
+    position: relative;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 264 / 188;
+    border-top-left-radius: 24px;
+    border-top-right-radius: 24px;
+    overflow: hidden;
+  }
 
-        &__image {
-                width: 100%;
-                height: 100%;
-                object-fit: cover;
-                display: block;
-        }
+  &__image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
 
-        &__tag {
-                position: absolute;
-                font: $font-card-tag;
-                top: 12px;
-                right: 12px;
-                color: $tag-primary-text;
-                background-color: $tag-primary-background;
-                padding: 4px 12px;
-                border-radius: 40px;
-                min-width: 61px;
-                height: 24px;
-                display: flex;
-                align-items: center;
-                justify-content: center;
-        }
+  &__tag {
+    position: absolute;
+    font: $font-card-tag;
+    top: 12px;
+    right: 12px;
+    color: $tag-primary-text;
+    background-color: $tag-primary-background;
+    padding: 4px 12px;
+    border-radius: 40px;
+    min-width: 61px;
+    height: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
 
-        &__info {
-                width: auto;
-                padding: 16px;
-        }
+  &__info {
+    width: auto;
+    padding: 16px;
+  }
 
-        &__location {
-                font-size: 0;
-        }
+  &__location {
+    font-size: 0;
+  }
 
-        &__country {
-                font: $font-card-country;
-                color: $card-title-default;
-        }
+  &__country {
+    font: $font-card-country;
+    color: $card-title-default;
+  }
 
-        &__days {
-                font: $font-card-days;
-                color: $card-text-default;
-        }
+  &__days {
+    font: $font-card-days;
+    color: $card-text-default;
+  }
 
-        &__title {
-                font: $font-card-title;
-                color: $card-text-default;
-                margin: 8px 0 0;
-                word-wrap: break-word;
-        }
+  &__title {
+    font: $font-card-title;
+    color: $card-text-default;
+    margin: 8px 0 0;
+    word-wrap: break-word;
+  }
 
-        &__footer {
-                width: auto;
-                background: $circuit-card-bottom-bar-background-default;
-                border-bottom-left-radius: 24px;
-                border-bottom-right-radius: 24px;
-                padding: 12px 16px 16px;
-                display: flex;
-                justify-content: space-between;
-                align-items: flex-end;
-        }
+  &__footer {
+    width: auto;
+    background: $circuit-card-bottom-bar-background-default;
+    border-bottom-left-radius: 24px;
+    border-bottom-right-radius: 24px;
+    padding: 12px 16px 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+  }
 
-        &__price {
-                display: flex;
-                flex-direction: column;
+  &__price {
+    display: flex;
+    flex-direction: column;
 
-                .card__label {
-                        font: $font-card-from;
-                        color: $card-top-price-text;
-                }
+    .card__label {
+      font: $font-card-from;
+      color: $card-top-price-text;
+    }
 
-                .card__amount {
-                        font: $font-card-price;
-                        color: $card-price;
-                }
+    .card__amount {
+      font: $font-card-price;
+      color: $card-price;
+    }
 
-                .card__desglose {
-                        display: flex;
-                        align-items: center;
-                        gap: 4px;
-                        color: $card-breakdown-foreground-default;
-                        font: $font-card-link;
-                        cursor: pointer;
-                        text-decoration: underline;
+    .card__desglose {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      color: $card-breakdown-foreground-default;
+      font: $font-card-link;
+      cursor: pointer;
+      text-decoration: underline;
 
-                        &:hover {
-                                color: $fg-link-hover;
-                        }
+      &:hover {
+        color: $fg-link-hover;
+      }
 
-                        .card__arrow {
-                                width: 12px;
-                                height: 12px;
-                                background: currentColor;
-                                mask-size: contain;
-                                mask-repeat: no-repeat;
-                                mask-position: center;
-                                transform: rotate(270deg);
-                        }
-                }
-        }
+      .card__arrow {
+        width: 12px;
+        height: 12px;
+        background: currentColor;
+        mask-size: contain;
+        mask-repeat: no-repeat;
+        mask-position: center;
+        transform: rotate(270deg);
+      }
+    }
+  }
 
-        &__button {
-                width: 113px;
-                height: 40px;
-                padding: 8px 24px;
-                font: $font-card-button;
-                color: $btn-secondary-text-default;
-                background: transparent;
-                border: 1px solid $btn-secondary-border-default;
-                border-radius: 208px;
-                cursor: pointer;
-                transition: all 0.2s ease;
+  &__button {
+    width: 113px;
+    height: 40px;
+    padding: 8px 24px;
+    font: $font-card-button;
+    color: $btn-secondary-text-default;
+    background: transparent;
+    border: 1px solid $btn-secondary-border-default;
+    border-radius: 208px;
+    cursor: pointer;
+    transition: all 0.2s ease;
 
-                &:hover {
-                        background: $btn-secondary-background-hover;
+    &:hover {
+      background: $btn-secondary-background-hover;
+    }
+  }
+}
 
-                }
-        }
+@media (max-width: $breakpoint-mobile) {
+  .card__footer {
+    flex-direction: column;
+    gap: 12px;
+  }
 
+  .card__price {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: row;
+    width: 100%;
+  }
+
+  .card__label {
+    display: block;
+    font-size: 12px;
+    line-height: 1.2;
+    text-align: right;
+  }
+
+  .card__amount {
+    display: block;
+    font-weight: bold;
+    font-size: 18px;
+    line-height: 1.2;
+    text-align: right;
+  }
+
+  .card__desglose {
+    margin-right: auto;
+    text-align: left;
+  }
+
+  .card__button {
+    width: 100%;
+    margin-top: 8px;
+  }
 }

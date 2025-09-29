@@ -1,5 +1,6 @@
 @use "../abstracts/typography" as *;
 @use "../abstracts/variables.semantic" as *;
+@use "../layout/layout" as *;
 
 /* Base Styles */
 
@@ -14,7 +15,12 @@ body {
 }
 
 /* Headings */
-h1, h2, h3, h4, h5, h6 {
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
   font-family: $font-secondary;
   font-weight: 700;
   color: $fg-on-white-default;
@@ -52,12 +58,24 @@ button {
     text-align: center;
     min-height: 74px;
     padding: 2rem 1rem;
+
+    @media (max-width: $breakpoint-mobile) {
+      width: 100%;
+      padding-left: 0;
+      padding-right: 0;
+
+    }
   }
+
 
   &__title {
     font: $font-section-title;
     color: $section-title-default;
     margin-bottom: 0.5rem;
+
+    @media (max-width: $breakpoint-mobile) {
+      font: 700 30px/32px $font-secondary;
+    }
   }
 
   &__subtitle {
@@ -84,9 +102,7 @@ a:focus-visible,
 button:focus-visible,
 input[type="checkbox"]:focus-visible,
 input[type="number"]:focus-visible {
-  outline: 2px solid #ff6600; 
+  outline: 2px solid #ff6600;
   outline-offset: 2px;
   border-radius: 4px;
 }
-
-

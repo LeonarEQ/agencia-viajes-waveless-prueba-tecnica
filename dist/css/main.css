@@ -45,87 +45,6 @@ ol {
   list-style: none;
 }
 
-/* Base Styles */
-html {
-  font-size: 100%;
-}
-
-body {
-  font: "Nunito", sans-serif 400 16px/24px;
-  color: #342e34;
-  background-color: #ffffff;
-}
-
-/* Headings */
-h1, h2, h3, h4, h5, h6 {
-  font-family: "Syne", sans-serif;
-  font-weight: 700;
-  color: #342e34;
-  line-height: 1.2;
-}
-
-/* Paragraphs */
-p {
-  font: "Nunito", sans-serif 400 16px/24px;
-  color: #342e34;
-}
-
-/* Links */
-a {
-  color: #622760;
-  transition: color 0.2s ease-in-out;
-}
-a:hover {
-  color: #471f45;
-}
-
-/* Buttons */
-button {
-  cursor: pointer;
-  border: none;
-  background: none;
-}
-
-/* Intro section */
-.section-intro .container {
-  max-width: 1128px;
-  margin: 0 auto;
-  text-align: center;
-  min-height: 74px;
-  padding: 2rem 1rem;
-}
-.section-intro__title {
-  font: 700 38px/40px "Syne", sans-serif;
-  color: #2f222f;
-  margin-bottom: 0.5rem;
-}
-.section-intro__subtitle {
-  font: 400 22px/26px "Nunito", sans-serif;
-  color: #6b7d8d;
-  margin: 0;
-}
-
-.visually-hidden {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  padding: 0;
-  margin: -1px;
-  overflow: hidden;
-  clip: rect(0, 0, 0, 0);
-  white-space: nowrap;
-  border: 0;
-}
-
-a:focus-visible,
-button:focus-visible,
-input[type=checkbox]:focus-visible,
-input[type=number]:focus-visible {
-  outline: 2px solid #ff6600;
-  outline-offset: 2px;
-  border-radius: 4px;
-}
-
 .container {
   width: 100%;
   max-width: 1440px;
@@ -133,9 +52,9 @@ input[type=number]:focus-visible {
   padding-left: 16px;
   padding-right: 16px;
 }
-@media (max-width: 959px) {
+@media (max-width: 1023px) {
   .container {
-    max-width: 959px;
+    max-width: 1023px;
     padding-left: 12px;
     padding-right: 12px;
   }
@@ -149,7 +68,7 @@ input[type=number]:focus-visible {
 }
 @media (max-width: 390px) {
   .container {
-    max-width: 390px;
+    width: 100%;
     padding-left: 4px;
     padding-right: 4px;
   }
@@ -160,7 +79,7 @@ input[type=number]:focus-visible {
   grid-template-columns: repeat(12, 1fr);
   gap: 24px;
 }
-@media (max-width: 959px) {
+@media (max-width: 1023px) {
   .grid {
     gap: 20px;
   }
@@ -225,7 +144,8 @@ input[type=number]:focus-visible {
 }
 
 .layout {
-  width: 1440px;
+  width: 100%;
+  max-width: 1440px;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -235,22 +155,149 @@ input[type=number]:focus-visible {
   padding-bottom: 72px;
   gap: 72px;
 }
+@media (max-width: 1023px) {
+  .layout {
+    gap: 12px;
+    padding-left: 36px;
+    padding-right: 36px;
+    padding-top: 12px;
+  }
+}
+@media (max-width: 390px) {
+  .layout {
+    gap: 12px;
+    padding-left: 0;
+    padding-right: 0;
+    padding-top: 12px;
+  }
+}
 .layout__content {
-  width: 1128px;
+  width: 100%;
+  max-width: 1128px;
   display: flex;
   justify-content: space-between;
   align-items: flex-start;
   gap: 24px;
 }
-@media (max-width: 959px) {
-  .layout {
-    flex-direction: column;
+@media (max-width: 1023px) {
+  .layout__content {
+    padding-left: 24px;
+    padding-right: 24px;
   }
+}
+@media (max-width: 390px) {
+  .layout__content {
+    padding-left: 5px;
+    padding-right: 5px;
+  }
+}
+
+/* Base Styles */
+html {
+  font-size: 100%;
+}
+
+body {
+  font: "Nunito", sans-serif 400 16px/24px;
+  color: #342e34;
+  background-color: #ffffff;
+}
+
+/* Headings */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: "Syne", sans-serif;
+  font-weight: 700;
+  color: #342e34;
+  line-height: 1.2;
+}
+
+/* Paragraphs */
+p {
+  font: "Nunito", sans-serif 400 16px/24px;
+  color: #342e34;
+}
+
+/* Links */
+a {
+  color: #622760;
+  transition: color 0.2s ease-in-out;
+}
+a:hover {
+  color: #471f45;
+}
+
+/* Buttons */
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+/* Intro section */
+.section-intro .container {
+  max-width: 1128px;
+  margin: 0 auto;
+  text-align: center;
+  min-height: 74px;
+  padding: 2rem 1rem;
+}
+@media (max-width: 390px) {
+  .section-intro .container {
+    width: 100%;
+    padding-left: 0;
+    padding-right: 0;
+  }
+}
+.section-intro__title {
+  font: 700 38px/40px "Syne", sans-serif;
+  color: #2f222f;
+  margin-bottom: 0.5rem;
+}
+@media (max-width: 390px) {
+  .section-intro__title {
+    font: 700 30px/32px "Syne", sans-serif;
+  }
+}
+.section-intro__subtitle {
+  font: 400 22px/26px "Nunito", sans-serif;
+  color: #6b7d8d;
+  margin: 0;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+a:focus-visible,
+button:focus-visible,
+input[type=checkbox]:focus-visible,
+input[type=number]:focus-visible {
+  outline: 2px solid #ff6600;
+  outline-offset: 2px;
+  border-radius: 4px;
 }
 
 .header {
   background-color: #ffffff;
   border-bottom: 1px solid #ff8f50;
+}
+@media (max-width: 390px) {
+  .header {
+    width: 100%;
+  }
 }
 .header .container {
   display: flex;
@@ -258,6 +305,11 @@ input[type=number]:focus-visible {
   justify-content: space-between;
   height: 80px;
   padding: 0 32px;
+}
+@media (max-width: 1023px) {
+  .header .container {
+    padding: 0 18px;
+  }
 }
 .header__logo {
   display: flex;
@@ -273,6 +325,11 @@ input[type=number]:focus-visible {
   width: 736px;
   height: 80px;
 }
+@media (max-width: 744px) {
+  .header__nav {
+    display: none;
+  }
+}
 .header__menu {
   display: flex;
   align-items: center;
@@ -282,6 +339,16 @@ input[type=number]:focus-visible {
   margin: 0;
   padding: 0;
   height: 100%;
+}
+@media (max-width: 1023px) {
+  .header__menu {
+    gap: 0;
+  }
+}
+@media (max-width: 744px) {
+  .header__menu {
+    display: none;
+  }
 }
 .header__link {
   font: 600 16px/20px "Nunito", sans-serif;
@@ -319,6 +386,11 @@ input[type=number]:focus-visible {
   text-decoration: none;
   transition: background-color 0.2s ease;
 }
+@media (max-width: 744px) {
+  .header__actions .btn--primary {
+    display: none;
+  }
+}
 .header__actions .btn--primary:hover, .header__actions .btn--primary:focus-visible {
   background: #471f45;
 }
@@ -328,6 +400,40 @@ input[type=number]:focus-visible {
   display: inline-block;
   background: currentColor;
   mask-size: cover;
+}
+.header__icon-empty {
+  width: 24px;
+  height: 24px;
+  display: inline-block;
+  background: none;
+}
+
+.header__burger {
+  display: none;
+  width: 32px;
+  height: 32px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+@media (max-width: 744px) {
+  .header__burger {
+    display: block;
+  }
+}
+.header__burger .header__burger-icon {
+  width: 100%;
+  height: 100%;
+  mask-repeat: no-repeat;
+  mask-position: center;
+  mask-size: contain;
+  display: block;
+  background: #622760;
+}
+@media (max-width: 744px) {
+  .header__burger {
+    display: block;
+  }
 }
 
 .hero {
@@ -354,13 +460,29 @@ input[type=number]:focus-visible {
   gap: 1.5rem;
   text-align: center;
 }
+@media (max-width: 744px) {
+  .hero__content {
+    width: 310px;
+    padding: 32px 40px;
+  }
+}
 .hero__title {
   font: 700 30px/34px "Syne", sans-serif;
   color: #ffffff;
 }
+@media (max-width: 744px) {
+  .hero__title {
+    font: 700 36px/40px "Syne", sans-serif;
+  }
+}
 .hero__subtitle {
   font: 500 20px/20px "Nunito", sans-serif;
   color: #ffffff;
+}
+@media (max-width: 744px) {
+  .hero__subtitle {
+    font: 500 24px/28px "Nunito", sans-serif;
+  }
 }
 .hero__cta {
   font: 600 18px/24px "Nunito", sans-serif;
@@ -442,6 +564,11 @@ input[type=number]:focus-visible {
   padding-top: 40px;
   padding-bottom: 24px;
   border-radius: 24px;
+}
+@media (max-width: 1023px) {
+  .filter {
+    display: none;
+  }
 }
 .filter__title {
   font: 700 18px/24px "Syne", sans-serif;
@@ -706,11 +833,56 @@ input[type=number]:focus-visible {
   color: #817781;
 }
 
+.filters-button {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 152px;
+  height: 40px;
+  padding: 8px 14px;
+  border: 1px solid rgba(98, 47, 96, 0.1607843137);
+  border-radius: 208px;
+  background-color: #FAF7F5;
+  cursor: default;
+  pointer-events: none;
+}
+@media (max-width: 1023px) {
+  .filters-button {
+    display: inline-flex;
+  }
+}
+@media (max-width: 390px) {
+  .filters-button {
+    display: inline-flex;
+    margin: 0 auto;
+  }
+}
+.filters-button__icon {
+  width: 20px;
+  height: 20px;
+  background-color: #2F222F;
+  mask-repeat: no-repeat;
+  mask-position: center;
+  mask-size: contain;
+}
+.filters-button__text {
+  font: 600 20px/24px "Nunito", sans-serif;
+  color: #2F222F;
+}
+
 .cards-grid {
   display: grid;
   flex-direction: column;
   gap: 32px;
   width: 100%;
+}
+@media (max-width: 1023px) {
+  .cards-grid {
+    max-width: 1023px;
+    padding-left: 12px;
+    padding-right: 12px;
+  }
 }
 
 .cards-section {
@@ -728,6 +900,18 @@ input[type=number]:focus-visible {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 24px;
+}
+@media (max-width: 744px) {
+  .cards-section__list {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+  }
+}
+@media (max-width: 390px) {
+  .cards-section__list {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
 }
 
 .card {
@@ -849,6 +1033,40 @@ input[type=number]:focus-visible {
   background: #f6f7f8;
 }
 
+@media (max-width: 390px) {
+  .card__footer {
+    flex-direction: column;
+    gap: 12px;
+  }
+  .card__price {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: row;
+    width: 100%;
+  }
+  .card__label {
+    display: block;
+    font-size: 12px;
+    line-height: 1.2;
+    text-align: right;
+  }
+  .card__amount {
+    display: block;
+    font-weight: bold;
+    font-size: 18px;
+    line-height: 1.2;
+    text-align: right;
+  }
+  .card__desglose {
+    margin-right: auto;
+    text-align: left;
+  }
+  .card__button {
+    width: 100%;
+    margin-top: 8px;
+  }
+}
 .modal {
   position: absolute;
   top: 98%;
@@ -862,6 +1080,12 @@ input[type=number]:focus-visible {
   display: flex;
   flex-direction: column;
   overflow: hidden;
+}
+@media (max-width: 744px) {
+  .modal {
+    left: 100%;
+    transform: translateX(-100%);
+  }
 }
 .modal.is-visible {
   display: block;
@@ -966,6 +1190,12 @@ input[type=number]:focus-visible {
   justify-content: center;
   align-items: center;
   gap: 10px;
+}
+@media (max-width: 744px) {
+  .footer__top {
+    justify-content: left;
+    padding-left: 24px;
+  }
 }
 .footer__logo img {
   width: 144.7px;

@@ -45,6 +45,7 @@
                                         </li>
                                         <li class="header__item">
                                                 <a href="#sobre-nosotros" class="header__link">
+                                                        <span class="header__icon-empty"></span>
                                                         <span>Sobre nosotros</span>
                                                 </a>
                                         </li>
@@ -56,6 +57,12 @@
                                 <a href="#reserva" class="btn btn--primary"
                                         aria-label="Ir a la sección de reserva">Reserva</a>
                         </div>
+
+                        <!-- Menú hamburguesa -->
+                        <button class="header__burger" aria-label="Abrir menú">
+                                <span class="header__burger-icon"
+                                        style="mask-image:url('src/assets/icons/BurgerMenu.svg')"></span>
+                        </button>
                 </div>
         </header>
 
@@ -400,6 +407,15 @@
                         </aside>
 
                         <section class="cards-grid">
+
+                                <!-- Botón accesible para responsive -->
+                                <button class="filters-button" aria-hidden="true">
+                                        <span class="filters-button__icon"
+                                                style="mask-image: url('src/assets/icons/bars.svg')"
+                                                aria-hidden="true"></span>
+                                        <span class="filters-button__text">Ver filtros</span>
+                                </button>
+
                                 <section class="cards-section">
                                         <h3 class="cards-section__title">Asia</h3>
                                         <div class="cards-section__list">
@@ -427,14 +443,20 @@
                                                                 <div class="card__price">
                                                                         <span class="card__label">Desde</span>
                                                                         <span class="card__amount">248,00 €</span>
-                                                                        <span class="card__desglose">
+                                                                        <button class="card__desglose"
+                                                                                aria-haspopup="dialog"
+                                                                                aria-controls="modal-precio">
                                                                                 Ver desglose
                                                                                 <span class="card__arrow"
-                                                                                        style="mask-image:url('src/assets/icons/arrow.svg')"></span>
-                                                                        </span>
+                                                                                        style="mask-image:url('src/assets/icons/arrow.svg')"
+                                                                                        aria-hidden="true"></span>
+                                                                        </button>
                                                                 </div>
                                                                 <button class="card__button">Reservar</button>
                                                         </div>
+
+
+
                                                 </article>
 
                                                 <!-- Card 2 -->
@@ -459,11 +481,14 @@
                                                                 <div class="card__price">
                                                                         <span class="card__label">Desde</span>
                                                                         <span class="card__amount">248,00 €</span>
-                                                                        <span class="card__desglose">
+                                                                        <button class="card__desglose"
+                                                                                aria-haspopup="dialog"
+                                                                                aria-controls="modal-precio">
                                                                                 Ver desglose
                                                                                 <span class="card__arrow"
-                                                                                        style="mask-image:url('src/assets/icons/arrow.svg')"></span>
-                                                                        </span>
+                                                                                        style="mask-image:url('src/assets/icons/arrow.svg')"
+                                                                                        aria-hidden="true"></span>
+                                                                        </button>
                                                                 </div>
                                                                 <button class="card__button">Reservar</button>
                                                         </div>

@@ -27,7 +27,7 @@ $breakpoint-mobile: 390px;
   }
 
   @media (max-width: $breakpoint-mobile) {
-    max-width: $breakpoint-mobile;
+    width: 100%;
     padding-left: 4px;
     padding-right: 4px;
   }
@@ -79,6 +79,13 @@ $breakpoint-mobile: 390px;
     padding-top: 12px;
   }
 
+  @media (max-width: $breakpoint-mobile) {   
+    gap: 12px;
+    padding-left: 0;
+    padding-right: 0;
+    padding-top: 12px;
+  }
+
   &__content {
     width: 100%;
     max-width: 1128px;
@@ -90,7 +97,11 @@ $breakpoint-mobile: 390px;
     @media (max-width: $breakpoint-tablet-large) {     
       padding-left: 24px;
       padding-right: 24px;
+    }
 
+    @media (max-width: $breakpoint-mobile) {     
+      padding-left: 5px;
+      padding-right: 5px;
     }
 
   }
